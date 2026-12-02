@@ -1,0 +1,10 @@
+{
+  "prompt": "Retro analog film portrait of the specific man from the reference image, wearing a light cream short-sleeve t-shirt with the text 'FOCUS MAN' perfectly and cleanly printed in bold black letters across the center of the chest. He is standing against a brick wall. Warm sunset lighting with subtle lens flare, 35mm film grain simulation, mild color shift towards warm hues. 50mm lens, f/4.0. His facial identity, short brown hair, and beard perfectly match the reference. Do not alter his face.",
+  "negative_prompt": "modern digital look, over-smoothed skin, clean sterile lighting, desaturated, mismatched identity, different person, typos in text, misspelled words, distorted text, wrong letters, 'F0CUS', 'MANS'",
+  "image_input": "https://i.imgur.com/4ZZlr2B.jpg",
+  "api_parameters": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "output_format": "jpeg"
+  }
+}

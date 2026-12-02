@@ -1,0 +1,10 @@
+{
+  "prompt": "High-end studio photography of the specific man from the reference image, wearing a crisp light cream short-sleeve t-shirt with the text 'FOCUS MAN' perfectly and cleanly printed in bold black letters across the center of the chest. He is looking directly at the camera with a confident, neutral expression. Professional multi-point studio lighting setup: key light, fill light, and subtle rim light separating him from the background. Seamless mid-grey studio backdrop perfectly lit. 85mm prime lens, f/8.0, ISO 100 for maximum sharpness. Extremely high detail. His facial identity, short brown hair, and beard perfectly match the reference. Do not alter his face.",
+  "negative_prompt": "candid, outdoors, blurry background, bad lighting, natural light, messy hair, plastic skin, airbrushed texture, overexposed, low resolution, mismatched identity, different person, typos in text, misspelled words, distorted text, wrong letters, 'F0CUS', 'MANS'",
+  "image_input": "https://i.imgur.com/4ZZlr2B.jpg",
+  "api_parameters": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "output_format": "jpeg"
+  }
+}

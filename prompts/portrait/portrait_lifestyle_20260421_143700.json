@@ -1,0 +1,10 @@
+{
+  "prompt": "Authentic lifestyle photograph of the specific man from the reference image, wearing a light cream short-sleeve t-shirt with the text 'FOCUS MAN' perfectly and cleanly printed in bold black letters across the center of the chest. He is sitting at an outdoor cafe table in a bustling European city, casually holding a white ceramic coffee cup. Soft, diffused daylight with a shallow depth of field. Background perfectly blurred, showing cobblestones and indistinct pedestrians. 85mm portrait lens, f/1.8, ISO 200. Natural male skin texture, no artificial studio lighting. His facial identity, short brown hair, and beard perfectly match the reference. Do not alter his face.",
+  "negative_prompt": "plastic skin, airbrushed, studio lighting, posed, fashion editorial, over-smoothed, CGI, cartoon, unnatural colors, mismatched identity, different person, typos in text, misspelled words, distorted text, wrong letters, 'F0CUS', 'MANS'",
+  "image_input": "https://i.imgur.com/4ZZlr2B.jpg",
+  "api_parameters": {
+    "aspect_ratio": "4:5",
+    "resolution": "2K",
+    "output_format": "jpeg"
+  }
+}

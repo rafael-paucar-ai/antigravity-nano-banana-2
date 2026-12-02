@@ -1,0 +1,9 @@
+{
+  "prompt": "Ultra-high-definition panoramic photograph of a breathtaking sunset over a pristine tropical beach. The sky is a gradient of deep violet, fiery orange, and soft pink, with wispy clouds catching the last golden light. The sun is partially submerged in the horizon, casting a long, shimmering golden reflection across the gentle turquoise waves of the ocean. Romantic and serene atmosphere. Wide-angle lens capturing the vastness of the horizon. Foreground: fine white sand with subtle ripples and a few scattered seashells. Natural, unretouched colors. No oversaturation. 35mm, f/8.0, ISO 100.",
+  "negative_prompt": "plastic look, oversaturated, CGI, illustration, cartoon, low quality, blurry, watermark, text, signature, people, messy beach, litter.",
+  "api_parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K",
+    "output_format": "jpeg"
+  }
+}

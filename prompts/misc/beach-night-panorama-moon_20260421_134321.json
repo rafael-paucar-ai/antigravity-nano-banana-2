@@ -1,0 +1,10 @@
+{
+  "prompt": "Authentic panoramic night photograph of the same tropical beach from the previous image, now under the moonlight. The sky is a deep midnight blue, almost black in some areas, scattered with a dense field of brilliant stars and the hazy arc of the Milky Way. A bright, glowing crescent moon is high in the sky, reflecting a cool silvery trail across the now dark turquoise waves. The palm trees on the right are rendered as sharp silhouettes against the star-filled sky. The fine white sand in the foreground is illuminated by the moon, showing a cool, almost metallic sheen. Same composition and camera angle. 35mm, f/2.8, ISO 800. No noise smoothing. Do not beautify.",
+  "negative_prompt": "daylight, sunset colors, bright sun, oversaturated, CGI, illustration, cartoon, low resolution, blurry, people, litter, plastic look.",
+  "image_input": "https://v3b.fal.media/files/b/0a972d31/8IHDV8CEZ3eQpJhofEdFm_wMaQnFUN.jpg",
+  "api_parameters": {
+    "aspect_ratio": "16:9",
+    "resolution": "2K",
+    "output_format": "jpeg"
+  }
+}

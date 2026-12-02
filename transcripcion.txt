@@ -1,0 +1,520 @@
+Chapter 1: Introducción: Nano Banana 2 + Antigravity
+0:000 seconds¿Qué pasaría si pudieras generar exactamente la imagen que tienes en mente en cuestión de segundos y sin tocar nada? Nano Banana 2 es el modelo
+0:077 secondsde generación de imágenes más potente, rápido y barato que existe ahora mismo.
+0:1111 secondsY seguramente ya lo has usado dentro de Gemini para contenido, infografías o marketing. Y con eso está muy bien, pero hoy eso cambiará por completo. Vas a
+0:2020 secondsdominar nano banan 2 a un nivel en el que la mayoría de personas actualmente desconoce, construyendo tus propios flujos agénticos, en donde Google
+0:2727 secondsAntirafities ocupará de absolutamente todo, diseñará y perfeccionará tus prompts, generará tus imágenes y organizará todos tus archivos en tu
+0:3535 secondsproyecto. Y todo esto en modo automático, tú solo compartes la idea.
+0:3939 secondsGoogle Antiravity hará el resto y te convertirás en alguien que no solo usa la inteligencia artificial para generar imágenes, sino que también para construir sistemas que trabajen por ti
+0:4747 secondsde manera 100% personalizada. Y en los vídeos anteriores, cambiaste la forma en cómo piensas y construyes software, no tengo dudas de que en este video
+0:5454 secondscambiarás por completo la forma en cómo produces contenido visual. Y como siempre, al final del video te compartiré el sistema totalmente gratis
+1:031 minute, 3 secondspara que tú mismo puedas implementarlo por tu cuenta y de manera 100% personalizada. Por cierto, si no me conoces, yo soy Rafael y durante los
+1:101 minute, 10 secondsúltimos 21 meses he construido más de 100 proyectos de inteligencia artificial y automatizaciones. Mi principal objetivo con este canal es ayudar a aquellas personas que estén iniciando en
+1:181 minute, 18 secondseste mundo de la inteligencia artificial, que quieran también avanzar mucho más rápido. Por eso estaré compartiendo todo lo que a mí me funciona actualmente para que puedas impulsar tus proyectos de manera mucho
+1:271 minute, 27 secondsmás efectiva y sin complicaciones, especialmente si eres una persona que nunca ha programado antes. Así que déjame decirte que si eres nuevo en este
+1:341 minute, 34 secondscanal, sé que estás en el lugar indicado. Ahora sí, comencemos. Hoy aprenderemos dos conceptos superinesantes y que realmente son
+1:421 minute, 42 secondsincreíblemente poderosos si sabemos usarlo de la manera correcta. Se trata de nano banana 2 y también del concepto de flujos agénticos. Vamos a explorar
+1:501 minute, 50 secondscada uno de estos mucho más a fondo, comenzando en primer lugar por entender qué es la tecnología de nano Banana 2.
+Chapter 2: Evolución de Nano Banana
+1:551 minute, 55 secondsComencemos entendiendo entonces un poco más acerca del contexto y también la evolución a lo largo de estos últimos meses de Nano Banana 2 y cómo desde el
+2:032 minutes, 3 secondsaño pasado esta serie de modelos de inteligencia artificial generativa de imágenes se ha convertido en una de las referentes, comenzando con el lanzamiento de Nano Banana a mediados de
+2:122 minutes, 12 secondsagosto del año pasado, en donde precisamente se captó la atención de muchas personas, ya que fue un modelo realmente rápido en cuanto a la generación de imágenes y bastante
+2:202 minutes, 20 secondspreciso también funcional pero limitado en muchos aspectos, como por ejemplo el renderizado de texto. o también la consistencia de personajes con una
+2:282 minutes, 28 secondscapacidad de razonamiento relativamente mínima a comparación de los modelos que tenemos ahora y también en cuanto a contexto. No obstante, igualmente en su
+2:352 minutes, 35 secondsmomento fue un modelo realmente espectacular, puesto que también Google nos lo compartió en su formato free en el cual pues podíamos evidentemente
+2:432 minutes, 43 secondsgenerar distintas imágenes, obviamente con limitaciones por día, pero pues es un momento para la exploración y descubrimiento de este tipo de tecnologías, pues fue realmente
+2:502 minutes, 50 secondsinteresante. 3 meses después, Google lanzó Nano Banana Pro, un modelo realmente diferente en cuanto a calidad
+2:572 minutes, 57 secondsde imágenes y también bastante destacado por su capacidad de razonamiento. En este caso, la adherencia a las instrucciones que tenía este modelo de
+3:053 minutes, 5 secondsNano Banana Pro era sumamente superlativo. en comparación a otros modelos de generación de imágenes como por ejemplo Mid Journey D y también GPT
+3:133 minutes, 13 secondsImage y demás modelos de inteligencia artificial generativa de imágenes, pues evidentemente era un outlier, así que definitivamente sí que hubo un salto en
+3:213 minutes, 21 secondseste aspecto, pero tenía dos grandes desventajas y de hecho aún las tiene. Y claramente estamos hablando de los recursos en tiempo y también costo,
+3:303 minutes, 30 secondsporque Nanoana Pro actualmente se demora realmente un tiempo considerablemente mayor en comparación a Nano Banana 2 para generar una única imagen y esto
+3:393 minutes, 39 secondsdebido también a su capacidad de razonamiento bastante amplificada y también el costo de cada generación de cada imagen está bastante por encima del
+3:463 minutes, 46 secondscosto promedio. Ahora bien, ¿qué ha hecho Google en este mes de febrero del 2026? Y es que decidió unificar en un solo modelo de inteligencia artificial
+3:553 minutes, 55 secondsgenerativa de imágenes la calidad y razonamiento de Nano Banana Pro con la velocidad de Gemini Flash para generar imágenes de alta calidad a una velocidad
+4:024 minutes, 2 secondsexcepcional. Y es precisamente así como surge a inicios del mes de febrero de este 2026 el modelo de nano banana 2, la cual se destaca por muchísimo de su
+Chapter 3: Las 3 Ventajas Clave de Nano Banana 2
+4:114 minutes, 11 secondscompetencia por factores supercríticos como por ejemplo la velocidad, la inteligencia y el precio del mismo.
+4:174 minutes, 17 secondsFactores que iremos revisando y explorando a lo largo de este video y los pondremos también en práctica más adelante utilizando el concepto de
+4:244 minutes, 24 secondsflujos agénticos. Literalmente a día de hoy, Nano Banana 2 es un modelo que no te obliga a elegir. Es un modelo mucho más rápido, mucho más barato, mucho más
+4:334 minutes, 33 secondsinteligente y con resultados de mucha mayor calidad. ¿Cuáles son las ventajas de usar Nano Banana 2 a día de hoy? Y es que son tres ventajas principales, las
+4:414 minutes, 41 secondscuales también el día de hoy seremos partícipes y testigos de que es sumamente lo que se habla de este modelo de generativa de imágenes. Y es que Nano
+4:494 minutes, 49 secondsBanana 2 está potenciado por el modelo de Gemini 3.1 Flash, el cual además de tener una alta capacidad de razonamiento, también lo hace a una
+4:584 minutes, 58 secondsvelocidad increíble. Entonces tenemos aquí el modelo de Gemini 3.1 Flash, el cual evidentemente potencia el proceso de generación de imágenes de Nano Banana
+5:065 minutes, 6 seconds2. ¿Y cuáles son los factores o ventajas que más son destacables de este modelo de día generativa de imágenes? Pues claramente son tres. En primer lugar que
+5:135 minutes, 13 secondses mucho más rápido. Luego también es un modelo de generativa mucho más barato en comparación con sus similares o cualquier otro modelo de la competencia.
+5:225 minutes, 22 secondsDe hecho, también el día de hoy aprenderemos a usar una forma bastante barata, incluso más aún de la que nos ofrece la API de Nano Banana 2. Y por
+5:295 minutes, 29 secondsúltimo, también es un modelo muchísimo más inteligente y esto se ve, evidentemente, reflejado en la calidad de las imágenes y en la adherencia a las
+5:375 minutes, 37 secondsinstrucciones que nosotros le mandemos a este modelo de inteligencia artificial generativa. Lo tienes absolutamente todo en un mismo modelo. Ahora bien, Nano Banana 2 tiene distintas características
+5:455 minutes, 45 secondsprincipales, las cuales pondremos a prueba el día de hoy. Y estamos hablando de las características principales que realmente están destacadas en su misma documentación. Con distintos ejemplos lo
+Chapter 4: Características Principales de Nano Banana 2
+5:545 minutes, 54 secondsveremos de manera mucho más práctica e ilustrativa. ¿Cuáles son sus características? En primer lugar tenemos al conocimiento en tiempo real.
+6:006 minutesPersonalmente pienso que esta es una de las características más destacadas de Nano Banana 2. Y es que en este caso, Nano Banana 2 tiene la capacidad de hacer una búsqueda en la web para poder
+6:086 minutes, 8 secondsnutrir de información a su proceso de generación de imágenes. Es lo que se conoce como web search o sino también como grounding Google search. y se tiene
+6:166 minutes, 16 secondsincorporada precisamente esta extensión para poder hacer búsqueda, por ejemplo, de distintos personajes, objetos, información para generar precisamente
+6:236 minutes, 23 secondssus diseños. Asimismo, también tenemos el renderizado de texto y es que en este caso, Nanobanana 2 es un excelente modelo de guía generativa de imágenes
+6:316 minutes, 31 secondspara generar textos en imágenes. Y también en este caso tenemos la capacidad de traducciones, la cual está vinculada, evidentemente, al renderizado de texto, pero también a la comprensión
+6:406 minutes, 40 secondsprofunda de distintos idiomas. Asimismo, por otra parte, tenemos también el hiperrealismo, el cual es más que evidente a lo largo de las distintas imágenes que es capaz de generar Nanoana
+6:496 minutes, 49 seconds2 para este tipo de contenido en el cual tenemos a distintas personas y pues evidentemente es un factor a tener en cuenta. Ahora bien, también tenemos otra característica, en este caso la
+6:576 minutes, 57 secondsconsistencia de personajes para asegurar la narrativa, en este caso de distintas secuencias de un mismo personaje a lo largo de varias escenas. Asimismo, otra
+7:057 minutes, 5 secondsde las características a destacar en este caso es el factor resoluciones y es que nanobanana 2 es capaz de generar imágenes en distintas resoluciones.
+7:137 minutes, 13 secondsTambién, por último, tenemos el ratio de aspecto y es que podemos cambiar nuestras propias imágenes entre distintos ratios de aspecto con bastante
+7:227 minutes, 22 secondssoltura, flexibilidad y simpleza, lo cual, pues, evidentemente puede ayudarnos muchísimo para asegurarnos de redistribuir nuestro contenido en
+7:297 minutes, 29 secondsdistintos formatos y resoluciones también con la característica anterior.
+7:337 minutes, 33 secondsAhora bien, cada una de estas características las vamos a poner a prueba el día de hoy con Nano Banana 2, de forma tal que podamos no solo entender un poco más a qué nos referimos
+7:417 minutes, 41 secondscon cada una de estas características, sino también para que ustedes mismos se animen a ponerlo a prueba en sus propios medios. En primer lugar, entonces comenzamos con la característica número
+Chapter 5: Característica #1 — Conocimiento en Tiempo Real
+7:507 minutes, 50 secondsuno, conocimiento avanzado y en tiempo real. En este caso, como les comenté antes, Nano Banana 2 tiene la capacidad de generar imágenes haciendo énfasis en
+7:587 minutes, 58 secondsla capacidad de razonamiento y búsqueda de contenido real y en tiempo real de información que pueda extraer de la web, que es lo que se conoce como web search
+8:078 minutes, 7 secondso grounding Google search. Ahora bien, ¿por qué es tan importante esta característica? Y es que esta capacidad de nanobanados no solo le da mayor
+8:148 minutes, 14 secondsentendimiento acerca de algún tópico que queramos ilustrar o graficar en algún diseño, sino que también le da bastante precisión al momento de graficar
+8:228 minutes, 22 secondsdistintos personajes, los cuales también sean conocidos. En este caso, como ejemplo, tenemos la siguiente imagen, una infografía educativa la cual explica cómo funciona chat GPT y en donde
+8:308 minutes, 30 secondstambién se le ha solicitado que incluya distintos componentes adicionales como etiquetas, simples, flechas, etcétera. Y lo que tenemos es un resultado bastante interesante. Si nos damos cuenta,
+8:388 minutes, 38 secondstenemos aquí esta infografía dividida en cuatro fases con texto bastante legible y claro. En este caso es precisamente lo que veremos a continuación, que es el
+8:478 minutes, 47 secondsrenderizado de texto, lo cual vemos evidentemente desde ahora que está funcionando de maravilla. Ahora bien, si nos damos cuenta en este caso la funcionalidad de web search o de
+8:558 minutes, 55 secondsgrounding Google Search está haciendo uso precisamente de la información que no banan 2 puede extraer a partir de la webción relevante en este caso acerca de
+9:049 minutes, 4 secondscómo funciona chat GPT y es por esa razón que podemos aquí visualizar distintos conceptos clave como por ejemplo el reconocimiento de patrones, el entendimiento de contexto y también
+9:129 minutes, 12 secondspor ejemplo la generación de lenguaje natural. Pero igualmente, no contentos con esta primera prueba, vayamos a hacer una siguiente generación de imagen, en
+9:199 minutes, 19 secondseste caso para poner un poco más a prueba, en un caso más complejo, a esta misma funcionalidad de web search. En este caso estamos hablando del siguiente ejemplo, ¿vale? El cual es exactamente
+9:289 minutes, 28 secondsel mismo tópico. Le hemos solicitado a Nanoanados 2 que ilustre un dashboard de visualización de datos mostrando cuántas personas usan herramientas de día hoy en
+9:369 minutes, 36 secondsdía en 2026. Y ahí bueno, le hemos puesto buenas especificaciones adicionales. Lo que me generó en este momento fue lo siguiente. Si nos damos cuenta, tenemos este gráfico, el cual
+9:439 minutes, 43 secondsevidentemente no son datos inventados, son datos que Nano Banana 2 ha podido extraer a partir de la web. De hecho, podemos ver acá que tenemos lo
+9:519 minutes, 51 secondssiguiente. Tenemos algunas estadísticas principales, como por ejemplo, el estimado de usuarios globales de inteligencia artificial, el cual está en 2.1 billones. También, por ejemplo, el
+10:0010 minutesla adopción, el ratio de adopción empresarial del 88% y también la creación, una predicción para la
+10:0710 minutes, 7 secondscreación de trabajo neto, en este caso de 97,000 de nuevos roles creados, lo cual es interesante también, por ejemplo, aquí como le hemos pedido un
+10:1410 minutes, 14 secondsgráfico de de regiones, nos ha generado lo siguiente, ¿no?, con el tema de los porcentajes y demás. Toda esta data, evidentemente no es inventada. Lo que ha
+10:2210 minutes, 22 secondsrealizado Nano Banana 2 ha sido en primer lugar hacer el web search y a partir de ello graficarlo. Evidentemente cabe resaltar también nuevamente el
+10:2910 minutes, 29 secondsrenderizado de texto, el cual se refleja en el texto que es sumamente visible y totalmente legible. Incluso de hecho, si nos vamos aquí a la parte inferior, en donde tenemos aquí un texto incluso
+10:3810 minutes, 38 secondsmucho más fino o más pequeño, si nos damos cuenta, pues no se pierde ahí la consistencia, ¿no? Tenemos a China, tenemos a India, Estados Unidos, Japón, United Kingdom y etcétera. Okay, si nos
+10:4610 minutes, 46 secondsdamos cuenta, pues eso se mantiene. De hecho, es una característica que vamos a ver más adelante, pero que desde ahora ya podemos evidenciarla. Ahora bien, vamos a ver entonces también para qué
+10:5210 minutes, 52 secondsotros ejemplos podemos poner a prueba esta capacidad del web search. Y es que no solamente para hacer investigaciones que se vean reflejadas en gráficos, sino
+11:0011 minutesque también para poder hacer un renderizado casi perfecto de sujetos o personas que existen y que están en la web a disposición de estos modelos. Por
+11:0811 minutes, 8 secondseso hemos hecho aquí la tercera prueba en este caso con el concepto de renderizado de sujetos y le hemos pedido lo siguiente, generar una imagen de la selección argentina celebrando la
+11:1611 minutes, 16 secondsvictoria del Mundial 2022. La generación ha sido la siguiente, ¿vale? Tenemos aquí, por ejemplo, parte del equipo de Argentina que fue campeón de Qatar 2022
+11:2511 minutes, 25 secondsy pues podemos ver realmente que están estos jugadores que muy probablemente todos nosotros conocemos. De hecho, algo muy particular en el prompt fue la segunda parte y es que si nos damos
+11:3311 minutes, 33 secondscuenta, le hemos colocado explícitamente que grafique a Messi sosteniendo el trofeo, lo cual se ve evidentemente reflejado en la imagen, rodeado de algunos jugadores, por ejemplo, Di
+11:4111 minutes, 41 secondsMaría, Julián Álvarez, de Paul, Divo Martínez con camisetas azul y blanco, pues porque evidentemente son Argentina, ¿no? Y pues evidentemente podemos ver que el renderizado de sujetos ha sido
+11:4911 minutes, 49 secondsmás que perfecto por precisamente estas características que les menciono. Cabe resaltar que si por ejemplo aquí hubiésemos decidido colocar algún otro equipo o algunos otros jugadores,
+11:5711 minutes, 57 secondsevidentemente el rentizado de sujetos también hubiese aplicado de manera casi perfecta. Entonces, si nos damos cuenta, este esta característica es bastante útil en términos no solo de datos
+12:0612 minutes, 6 secondsverídicos irrelevantes que se puedan extraer de la web, sino también para el renderizado de sujetos, saber exactamente, por ejemplo, cómo luce una persona en función a la información que
+12:1312 minutes, 13 secondstenemos a nuestra disposición en la web o también de alguna serie, alguna película, etcétera. De la misma forma también tenemos esta cuarta y última
+12:2112 minutes, 21 secondsprueba para esta primera característica principal de conocimiento avanzado en tiempo real, la cual es la de renderizado de sujetos. En este caso le pedí que graficara el póster de película
+12:2912 minutes, 29 secondsde John Wick, capítulo 4 y pues evidentemente aquí le puse algunas instrucciones un poco más específicas como para que no se equivoque la parte de la generación del texto y pues evidentemente vemos que también
+12:3712 minutes, 37 secondsnuevamente es una imagen bastante similar a la del póster oficial y claramente pues podemos ver que la imagen de John Wick es más que verídica.
+12:4512 minutes, 45 secondsEntonces, ¿por qué razón esta característica? es una característica super esencial y bastante diferenciadora por parte de nano banan 2. Y es que si lo comparamos con modelos de su
+12:5312 minutes, 53 secondscompetencia, como por ejemplo Flux, Satdream, Mid Journey, podemos ver que evidentemente estos modelos trabajan en base a la data de memoria con la cual
+13:0113 minutes, 1 secondhan sido entrenados, es decir, no tienen conocimiento de la data que existe realmente en tiempo real en la web, lo cual, evidentemente, limita enormemente
+13:1013 minutes, 10 secondsla generación de imágenes a este nivel, en donde básicamente queremos replicar la imagen de una persona o de algún dato que tengamos a nuestra disposición y
+13:1813 minutes, 18 secondspues evidentemente que no se tengan que comparar con una data de entrenamiento.
+13:2013 minutes, 20 secondssino más bien con la data que tengamos que extraer la web misma. Es así como funciona Nano Banana 2 y es así como también usa este proceso de Google
+13:2713 minutes, 27 secondsSearch Grounding para poder completar su proceso de generación de imágenes. Ahora pasemos a ver el punto número dos, una característica principal también superinesante en este caso el
+13:3513 minutes, 35 secondsrenderizado de texto y traducciones, lo cual también ya hemos venido viendo en las imágenes anteriores, ¿cierto?
+Chapter 6: Característica #2 — Renderizado de Texto y Traducciones
+13:3913 minutes, 39 secondsEntonces, tendemos aquí lo siguiente, el renderizado de texto. En este caso, lo que hemos colocado ha sido que genere una imagen de un menú impreso, por ejemplo, en este caso de comida peruana marina, eh con algunas secciones, ¿no?
+13:4813 minutes, 48 secondsPara que coloque ahí algunos platos eh random y vamos a ver exactamente qué es lo que nos generó. Y en ese caso pues podemos ver lo siguiente. Tenemos aquí letras muy pequeñas, lo cual
+13:5613 minutes, 56 secondsevidentemente hasta hace unos meses atrás, antes de que salga nano banana 2, pues se traducía en simplemente letras que eran ilegibles. No obstante, en esta
+14:0414 minutes, 4 secondsimagen, pues evidentemente podemos ver de manera bastante precisa y s exacta la generación de cada una de las letras de estas palabras que están contenidas en el menú. Por ejemplo, en la sección de
+14:1314 minutes, 13 secondsentradas tenemos aquí los siguientes platos y claramente podemos ver incluso hasta los ingredientes y los precios, ¿no? Porque es bastante exacta la generación en este caso del renderizado
+14:2014 minutes, 20 secondsde texto, por ejemplo, ¿no? La parte de cediches, pósteres, etcétera. Y todo eso, incluso la parte de abajo también podemos verla ahí mismo con la sección de precios en dólares y e impuestos no
+14:2914 minutes, 29 secondsincluidos, ¿no? Entonces, es un modelo bastante increíble por ese lado.
+14:3314 minutes, 33 secondsRenderizó de texto, incluso es una de las características que más puedo destacar de nano banana 2. Asimismo, también para seguir poniendo a prueba esta característica de renderizado de texto, hice la siguiente prueba, en este
+14:4114 minutes, 41 secondscaso diseñando una vista arquitectónica isométrica 3D de una casa moderna, evidentemente señalando alguna de las habitaciones. ¿Y por qué? porque aquí quería combinar dos puntos esenciales.
+14:4814 minutes, 48 secondsPor un lado, el renderizado de texto y también por otro lado la generación de las imágenes consistentes en función a la instrucción que yo le había dado. En este caso, por ejemplo, fue por esa razón que le coloqué cada una de las
+14:5614 minutes, 56 secondshabitaciones, por ejemplo, tres dormitorios, dos baños, cocina abierta, garaje, patio trasero. Y el resultado fue el siguiente. Nuevamente tenemos un resultado bastante eh interesante, bastante consistente con lo que se le ha
+15:0515 minutes, 5 secondspedido, por ejemplo, los tres dormitorios, los dos baños, el garaje, el patio, etcétera, e incluso también con el renderizado de textos señalando cada uno de estos habitaciones de manera
+15:1215 minutes, 12 secondssupercoherente. Luego también, evidentemente, dentro de esta característica principal tenemos a las traducciones y para eso también hemos preparado un ejemplo superinesante. En este caso el póster que habíamos
+15:2115 minutes, 21 secondspresentado antes de John Way capítulo 4 podemos también traducirlo a cualquier idioma que queramos y esto aplica para cualquier tipo de contenido que nosotros queramos, tal vez clonar, pero
+15:2815 minutes, 28 secondstraducidos a otro idioma sin importar si es un idioma que no conocemos, como por ejemplo en este caso se le pidió al modelo de enano banana 2 que generase el mismo póster, que básicamente lo
+15:3615 minutes, 36 secondsreplicase, pero que lo traduzca a un idioma chino. Entonces tenemos el siguiente resultado. De hecho, evidentemente nos damos cuenta que de dos puntos super importantes. Por un lado, lo más visual, evidentemente, es
+15:4515 minutes, 45 secondsel idioma, pero por otro tenemos también que la imagen es exactamente la misma.
+15:4815 minutes, 48 secondsSe ha mantenido el 99% de la imagen exactamente igual, tal y como se lo habíamos pedido anteriormente, pero lo único que se le ha cambiado fue el texto, traduciéndolo a un idioma chino.
+15:5615 minutes, 56 secondsY de hecho, este es un concepto que se aplicó para la generación de esta imagen, el cual se conoce como Jason Prompting. Eso también lo aprenderemos más adelante a lo largo del video, lo
+16:0316 minutes, 3 secondscual evidentemente nos permite ganar mucho más control al momento de editar una imagen y dejar todos los componentes exactos del mismo póster en este caso y
+16:1116 minutes, 11 secondssimplemente cambiar un único componente, en este caso el texto principal y después los autores y demás. Esta capacidad de traducir idiomas de Nano Banana 2 es realmente increíble, como
+16:1916 minutes, 19 secondspodemos ver y es que Nano Banana 2 a día de hoy tiene un 94% de precisión en renderizado de texto y también a traducciones a otros idiomas. Ahora
+16:2616 minutes, 26 secondsbien, hay un power tip que también quería compartirles en este punto, el cual es el de usar comillas al momento de indicarle ananobanados para que genere un texto dentro de una imagen,
+16:3416 minutes, 34 secondscomo por ejemplo lo hemos visto aquí anteriormente, en donde tenemos en este caso, por ejemplo, la imagen del menú, la cual apunta a el nombre del restaurante que está encerrado entre
+16:4216 minutes, 42 secondscomillas, el cual es la marea. Este es un protip bastante interesante porque realmente nos permite asegurarnos de que Nano Banana 2 entienda de manera clara cuál es el texto que queremos graficar en ese punto. De hecho, también lo
+16:5016 minutes, 50 secondspodemos ver aquí más adelante en el póster de John Wick que generamos en idioma inglés. en este caso, encerrando el título, entre comillas. Es un punto bastante interesante a resaltar. Ahora
+16:5816 minutes, 58 secondspasemos entonces con la característica número tres, la cual es consistencia de personajes. Y es que hasta antes del lanzamiento de Nano Banana 2, la consistencia de personajes era uno de
+17:0617 minutes, 6 secondslos principales problemas de la mayoría de los modelos de IA generativa de imágenes. Esto Nano Banana 2 lo ha resuelto por completo y ahora veremos por qué. En este primer ejemplo que he
+17:1317 minutes, 13 secondspreparado tenemos lo siguiente. Tenemos la consistencia de sujetos y también objetos. Y es que cuando hablamos de consistencia personajes, no solamente tenemos que pensar en los sujetos, también en los objetos que están
+Chapter 7: Característica #3 — Consistencia de Personajes y Objetos
+17:2117 minutes, 21 secondscontenidos dentro de estas imágenes. Son ambos, sujetos y objetos. Pues para su información, Nano Bananaos tiene la capacidad de mantener la consistencia de
+17:2917 minutes, 29 secondshasta cinco sujetos y también la fidelidad de hasta 14 objetos en una misma imagen, lo cual, evidentemente, nos va a permitir armar distintas
+17:3617 minutes, 36 secondshistorias de manera secuencial o narrativas que sigan un paso a paso en orden. Y pues cabe resalentar que todo esto lo podemos realizar sin alterar la apariencia de ambos, de los sujetos o de
+17:4517 minutes, 45 secondslos objetos. De hecho, es lo que tenemos a prueba en este primer ejemplo, en donde tenemos un joven latino de 22 años con su mascota, en este caso un capibara, el cual también lo tenemos en
+17:5217 minutes, 52 secondsuna escena uno, pero queremos pasarlo a un escena dos. Por ejemplo, en este caso en la escena un está sentado en un banco del parque y en la segunda escena estará sentado en su TV, mirando TV, junto con
+18:0118 minutes, 1 secondsu mascota. Si nos damos cuenta, la persona es exactamente la misma, tiene exactamente la misma ropa, exactamente la misma indumentaria, es bastante consistente en cuanto a apariencia
+18:0918 minutes, 9 secondsfísica al igual que su mascota. Y esto podríamos incluso seguir manteniéndolo de manera secuencial. Por ejemplo, ¿qué pasa si quiero seguir jugando con esta narrativa de el joven latino y su
+18:1718 minutes, 17 secondsmascota? En este caso, por ejemplo, podríamos también pedirle a Nano Banana 2 que nos lo grafique junto a un río tranquilo al atardecer. En este caso, pues evidentemente es lo que se le pidió
+18:2518 minutes, 25 secondsy es lo que hizo. Entonces, nuevamente podemos ver que cada uno de estos sujetos se está manteniendo de manera consistente, al igual que también la fidelidad de estos objetos es sumamente
+18:3318 minutes, 33 secondsincreíble. Si nos damos cuenta, tenemos ahí el mismo reloj, la misma ropa, exactamente la misma indumentaria. Todo es bastante similar. Ahora bien, iremos con la característica número cuatro,
+Chapter 8: Característica #4 — Adherencia Precisa a Instrucciones
+18:4018 minutes, 40 secondsadherencia precisa a las instrucciones del prompt. En este caso es una característica superinesante también puesto a que se presta perfectamente para cualquier producto brandeado, mockups o incluso material de marketing.
+18:5118 minutes, 51 secondsDe hecho, es lo que veremos a continuación. En este caso, aplicando el mismo concepto para materiales de marketing. Por ejemplo, tenemos el siguiente objeto. Tenemos en este caso un producto de cuidado de la piel, en
+18:5918 minutes, 59 secondseste caso de nombre Bliss Glow and Hydrets. Vamos a ver exactamente cómo esto lo podemos transformar en material de marketing con nanobalananados. Y es
+19:0619 minutes, 6 secondsque realmente es sencillo hacerlo con este modelo, como les comento, tenemos, por ejemplo, el siguiente producto, el cual está ya puesto en escena, por ejemplo, para usar en redes sociales o
+19:1419 minutes, 14 secondsen algún comercial, etcétera. También podemos, evidentemente, usarlo para que pose junto con una persona humana. En este caso, por ejemplo, en el siguiente en la siguiente imagen, en donde hay una
+19:2219 minutes, 22 secondspersona que está sosteniendo el producto sin necesidad de hacer todo el setup o tener que requerir de esta persona, etcétera. Es algo sumamente simple y
+19:3019 minutes, 30 secondstambién, como podemos ver, de alta calidad. Es precisamente la característica de adherencia precisa a las instrucciones o a los prompts, lo cual se usa principalmente para
+19:3719 minutes, 37 secondscontenido brandeado. Como les comento, el tema de los mocups, también para materiales de marketing, como es en este caso. Otra de las características bastante interesantes de nano banana 2, en este caso, es la característica número cinco, la de escenas de estudio.
+Chapter 9: Característica #5 — Ratios, Resoluciones y Ángulos
+19:4719 minutes, 47 secondsY es que, evidentemente, nosotros al momento de querer, por ejemplo, publicar distintas fotografías o imágenes a lo largo de todas nuestras redes sociales, ya sea de manera personal o bien profesional para alguna cuenta
+19:5619 minutes, 56 secondsempresarial, evidentemente tenemos un gran problema y es que muchas veces tenemos que batallar con los ratios de aspecto. Por ejemplo, una imagen la cual ha sido generada en un ratio incorrecto,
+20:0420 minutes, 4 secondsla cual queremos, por ejemplo, postear en un formato real o en algún formato carrusel o panorámico. Entonces, cada uno de estos cambios hoy en día se realiza de manera bastante complicada
+20:1220 minutes, 12 secondsmuchas veces, pero con una novenada dos tenemos absolutamente todo resuelto. De hecho, es evidentemente lo que vamos a ver a continuación, en donde en este caso podemos ver la primera imagen, la
+20:1920 minutes, 19 secondscual es la de una fotógrafa en la ciudad, la cual está en un rato de aspecto uno a uno, pero podemos ver que cada una de estas imágenes se puede ir adaptando o con nano banana 2 a cualquier ratio de aspecto que nosotros
+20:2820 minutes, 28 secondsestemos buscando, por ejemplo, del 4 al c y también para un formato real del 916. Evidentemente aquí tenemos dos puntos superinesantes. Uno es la consistencia de la imagen, si nos damos
+20:3620 minutes, 36 secondscuenta, es exactamente la misma y dos es el ratio de aspecto con el que se está generando esta nueva imagen. En este caso, cada uno de estos ratios ha ido cambiando y, evidentemente, la imagen se
+20:4320 minutes, 43 secondsha ido ajustando de manera super perfecta a cada uno de estos ratios.
+20:4620 minutes, 46 secondsBásicamente esta característica lo que permite es que cada una de las imágenes que vayas generando se mantengan alineados y consistentes independientemente de la orientación de
+20:5520 minutes, 55 secondsla imagen, ya sea vertical, ya sea panorámica, como lo estamos viendo en pantalla. Cabe resaltar que esto no solamente es un juego de ratios aspectos, sino también podemos extrapolarlo al tema de las resoluciones
+21:0321 minutes, 3 secondsque también habíamos visto antes. ¿Por qué? Porque evidentemente podemos también ajustar las distintas resoluciones para que nano banana 2 genere las imágenes con las variantes de cada una de estas. Entonces, por un
+21:1121 minutes, 11 secondslado, tenemos aquí a los ratios de aspecto y resoluciones. Pero también, ¿qué pasa si a esta misma imagen yo quisiera hacer una toma de un distinto ángulo? Por ejemplo, si quisiera
+21:1921 minutes, 19 secondsorientarla de perfil o desde arriba o desde abajo, etcétera. Eso también podemos modificarlo en función a los distintos ángulos que vayamos usando para cada una de estas imágenes. Por
+21:2721 minutes, 27 secondsejemplo, en este caso lo hemos aplicado a la playa de Copacabana en Brasil, en donde le pedimos que nos grafique una toma panorámica a nivel del suelo de
+21:3421 minutes, 34 secondsesta playa. En este caso también ahí colocando algunos componentes adicionales y lo que hizo, pues, evidentemente, fue lo siguiente, en donde vemos aquí la toma panorámica a nivel del suelo de esta playa. Ahora
+21:4221 minutes, 42 secondsbien, como les comento, ¿qué pasa si nosotros queremos variar los ángulos desde la cual se ha tomado esta misma foto? En este caso también podríamos seguir jugando con esta misma imagen,
+21:4921 minutes, 49 secondspor ejemplo, para pedirle en este caso una toma lateral de la misma playa. En este caso, de hecho, tenemos el siguiente resultado en donde se hizo la toma lateral a lo largo de la playa de
+21:5721 minutes, 57 secondsCopacabana y también, pues así seguir jugando con los distintos ángulos de las tomas, por ejemplo, para una toma de vista aérea, ¿vale? De arriba hacia abajo, en donde básicamente se ve
+22:0522 minutes, 5 secondsexactamente la misma playa, pero de este otro ángulo. Entonces, como les comentaba antes, no solo se trata de resoluciones, no solo se trata de aspectos de ratios, también podemos
+22:1322 minutes, 13 secondsjugar con muchos parámetros más, como por ejemplo la de los ángulos. Por ahí también la del mood, de la imagen y distintos argumentos más que evidentemente van a depender de lo que
+22:2122 minutes, 21 secondsnosotros estemos buscando replicar. Y por último, tenemos aquí nosotros una característica bastante buena también que es la de fidelidad visual mejorada e hiperrealismo. En este caso, pues
+Chapter 10: Característica #6 — Hiperrealismo y Fidelidad Visual
+22:2822 minutes, 28 secondsevidentemente esto hace referencia a que Nano Banana 2 se encarga de entregar imágenes con luz bastante vibrante y detalles mucho más finos, lo cual
+22:3722 minutes, 37 secondstambién repercute en la calidad y en la estética general del diseño, principalmente si estamos buscando generar imágenes de alto nivel de realismo, por ejemplo, como las que
+22:4522 minutes, 45 secondsvamos a generar a continuación. En este caso tenemos la primera, el cual es hiperrealismo. Tenemos, por ejemplo, esta imagen de una joven, ¿vale? la cual también, evidentemente, la hemos
+22:5222 minutes, 52 secondsreplicado para otras tomas, pero podemos ver, por ejemplo, aquí cada una de las imágenes, razonalmente, yo las veo bastante humanizadas, las veo bastante reales, principalmente la que está en la
+23:0023 minutesparte de arriba. ¿Por qué? Porque no es una piel bastante plástica, no es una imagen que refleje que sea generada por Ia, la cual muchas veces es una piel bastante plástica, casi que perfecta. En
+23:0723 minutes, 7 secondseste caso, incluso si nos acercamos un poco, podemos ver eh el iris, los ojos, las pestañas, las cejas. Cada uno de estos puntos son, o sea, son más que evidentes que parecen una foto real,
+23:1623 minutes, 16 secondsincluso los poros de la misma piel se pueden ver bastante eh realistas.
+23:2023 minutes, 20 secondsEntonces es por esa razón que también se destaca esta característica, la de fidelidad visual mejorada e hiperrealismo. Perfecto. Pero ya sabemos todas estas características principales de nano manana 2. Estoy seguro también
+23:2923 minutes, 29 secondsustedes se han sorprendido con cada una de estas, pero claro, tal vez una pregunta que tengamos ahora mismo es, ¿cómo podemos empezar a usar entonces nano banana 2? Pero en este caso no solamente vamos a aprender a usarla de
+Chapter 11: Cómo Usar Nano Banana 2 Gratis (Gemini + AI Studio)
+23:3723 minutes, 37 secondsuna manera profesional, sino que también vamos a aprender a usarla de manera sistemática a través de un flujo agéntico. Y qué mejor que hacerlo con Google Antiravity, que es precisamente la tecnología que hemos estado
+23:4523 minutes, 45 secondsaprendiendo a lo largo de los videos anteriores. Que por cierto, si estás iniciando en este nuevo mundo del desarrollo con inteligencia artificial, pues te dejo abajo una lista completa de
+23:5423 minutes, 54 secondsmis últimos videos para que aprendas a usar Antiravity de manera super profesional. Entonces, ya habiendo conocido la teoría y también la promesa de lo que vamos a generar, pasemos a la
+24:0224 minutes, 2 secondspráctica y a generar nuestras imágenes y también nuestro flujo agéntico. En primer lugar, ¿cómo podemos usar nano banana 2 de manera superfácil y accesible sin tener que pagar
+24:1024 minutes, 10 secondsabsolutamente nada? Pues es bastante sencillo, tenemos que dirigirnos en primer lugar a Gemini, Google y evidentemente nos tenemos que crear una cuenta dentro de la primera coincidencia del resultado de búsqueda. En este caso
+24:1924 minutes, 19 secondsyo ya estoy logueado a mi cuenta, así que podemos pasar directamente a generar las imágenes dentro de esta aplicación, la cual es más que evidente que es la plataforma oficial de Google.
+24:2624 minutes, 26 secondsSimplemente, por ejemplo, tenemos que dictarle qué imagen queremos generar y activar siempre la herramienta de generar imagen. En este caso, puedo describirle cualquier imagen. Por ejemplo, vamos a decirle lo siguiente.
+24:3624 minutes, 36 secondsGénérame una imagen de un gato, cachorro, dorado, hembra, que esté durmiendo en formato Pixar, por ejemplo.
+24:4224 minutes, 42 secondsY bueno, este prompt simplemente se lo enviamos y si nos damos cuenta aquí, evidentemente, vamos a comenzar a cargar nano bananados, que es precisamente lo que nos indica Gemini. Y bueno, vamos a tener que esperar unos cuantos segundos.
+24:5024 minutes, 50 secondsEn realidad esta generación muchas veces es bastante rápida. por ahí si carga es porque precisamente los servidores de Gemini están con mucha demanda en el momento, no es que realmente el modelo
+24:5824 minutes, 58 secondsse esté demorando mucho y eso lo vamos a realmente saber diferenciar en el momento en el que comencemos a ver el flujo agéntico en donde vamos a ver que las generaciones son más que instantáneas. Entonces, tenemos que
+25:0625 minutes, 6 secondsesperar unos cuantos segundos y pues tenemos el resultado final de esta generación de imagen, la cual es, como podemos ver una imagen bastante profesional de alta resolución y de
+25:1425 minutes, 14 secondshecho, pues si queremos usarla, tenemos que simplemente descargarla. Ahora bien, también como alternativa dos podemos usar Nano Banana 2 a través de Google AI Studio. En este caso tenemos que dirigirnos simplemente a la plataforma
+25:2225 minutes, 22 secondsde Google AI Studio. En este caso vamos a ver cuál es la alternativa. Es la primera. Y pues evidentemente para aquellos que están ya familiarizados con esa interfaz, pues saben perfectamente que lo primero que tienen que hacer es
+25:3025 minutes, 30 secondsseleccionar el modelo. En este caso nos dirigimos a la parte de la derecha y tenemos que filtrar aquí la sección de modelos de imágenes. Tenemos acceso a todos los modelos de imágenes. Por ejemplo, también tenemos el nano
+25:3825 minutes, 38 secondsbananana Pro, el nano banana 2 también, que es lo que vamos a usar ahora mismo, pero hay una indicación super importante, la cual es de pago. En Google AI Studio, Nano Banana 2 es un
+25:4625 minutes, 46 secondsmodelo de generativa, el cual funciona únicamente si es que tienes una APK y si esta APK tiene un pago vinculado a tu cuenta de Google. Entonces, si seleccionamos esta primera opción, la de
+25:5525 minutes, 55 secondsnano banana 2, pues evidentemente nos solicitará que comencemos a usarlo o bien desde algún plan de Google AI que sea pro o superior, o bien también
+26:0326 minutes, 3 secondsmediante un request con un APIT, que es precisamente lo que les estaba comentando. De hecho, podemos usar ambas opciones. Esto definitivamente ya queda su criterio, pero por ejemplo, si quisiéramos crear una AP y después
+26:1126 minutes, 11 secondsvincularla a un proceso de pago, pues tendríamos que seguir el siguiente paso a paso. nos dirigimos al icono de hamburguesa y pues tendríamos que irnos a la sección penúltima, la cual dice
+26:1926 minutes, 19 secondsgets API, ¿vale? Le damos clic ahí y pues tendríamos que crear aquí una primera API. En este caso, yo ya tengo alguno de los proyectos que estoy usando, pero todos están en free tier,
+26:2626 minutes, 26 secondscomo podemos ver. Evidentemente, para crear una primera API key, nos dirigimos al botón de create API key. Simplemente le damos a create key, se nos crea una llave bastante rápido. Aquí tenemos, por
+26:3426 minutes, 34 secondsejemplo, los datos de esta APK y pues se nos generan los datos de esta APK. De hecho, este es el detalle. Tendríamos que copiar esta Piqu y usarla al momento de generar nuestras imágenes en Google
+26:4326 minutes, 43 secondsStudio. Pero claro, antes nos faltaría un punto super importante, el cual es el de hacer el setup billing. En este caso, tendríamos que iniciar aquí un proceso
+26:5026 minutes, 50 secondsde vinculación de algún medio de pago para poder usar esta APIC. De hecho, aquí simplemente tenemos que seguir este paso a paso y el proceso estaría concluido de manera exitosa. Ahora bien,
+26:5926 minutes, 59 secondstampoco es necesario profundizar tanto en este punto porque como les comento, vamos a aprender el día de hoy a usar Nano Banana 2 de manera 100% personalizada mediante un flujo agéntico
+27:0827 minutes, 8 secondsy también con una alternativa 55% veces más barato que la que nos cobra actualmente el uso de la APC por generación de imágenes, que de hecho también tenemos esa información. ¿Cómo
+27:1627 minutes, 16 secondspodemos ver esa información? Simplemente tenemos que dirigirnos a la sección de modelos, en este caso nano banana 2, y podemos ver las siguientes opciones. En este caso, en primer lugar, tenemos al texto, nos están cobrando por el input.
+27:2627 minutes, 26 secondsEn primer lugar, mencionar que este costeo del texto es más que despreciable porque evidentemente este costo es por millón de tokens, básicamente cero, si es que estamos haciendo un request de
+27:3427 minutes, 34 secondsunas cuantas líneas. Y lo que sí tenemos que considerar es la imagen, en este caso el output, el cual es de 0.0672.
+27:4027 minutes, 40 secondsHay que grabarnos muy bien este monto porque más adelante vamos a ver exactamente a cuánto nos va a costar esta generación por cada una de las imágenes que vayamos a ver. Y hay un punto super importante, el cual es el de
+27:4927 minutes, 49 secondsel cut of, es decir, el conocimiento hasta qué punto lo dispone NAL Bananados. Y en este caso comenta que está con conocimiento actualizado hasta enero del 2025. Esto es más que un año,
+27:5727 minutes, 57 secondspero claro, evidentemente esta limitación podemos romperla a través de la funcionalidad nativa integrada de web search o Google search grounding que
+28:0528 minutes, 5 secondsdispone ananados para hacer búsqueda de información en tiempo real en la web.
+28:0828 minutes, 8 seconds¿Vale? Entonces, básicamente esa es la idea principal de estas dos formas de conectarlo solamente para su conocimiento. Ahora sí, mencionar una última vez que nosotros vamos a usarlo de manera mucho más profesional, sistematizada y 100% personalizable.
+28:1828 minutes, 18 secondsEntonces, eso nos lleva a una única herramienta, en este caso la de Google Antiravity. ¿Okay? Entonces, para instalar Google Antiravity dentro de nuestro ordenador tenemos que dirigirnos
+28:2628 minutes, 26 secondssimplemente a nuestra a nuestro navegador de preferencia y colocar Antiravity Google. En este caso tenemos que clicar en la primera opción y pues evidentemente se nos abrirá la siguiente
+Chapter 12: Descargar & Instalar Google Antigravity
+28:3528 minutes, 35 secondspantalla. En este caso, simplemente tenemos que descargarlo en este caso para el sistema operativo que estemos utilizando. En este caso estoy usando Windows, así que precisamente le daré clic a este botón. Ahora bien, tenemos
+28:4328 minutes, 43 secondsbastantes alternativas. En este caso, estos son los sistemas operativos.
+28:4628 minutes, 46 secondsEvidentemente tendremos que seleccionar el cuál estemos utilizando nosotros. Y, por ejemplo, si estamos en Windows, para saber cuál de esas opciones tenemos que utilizar, podemos ir al about your PC o
+28:5428 minutes, 54 secondsbien acerca de nuestra PC. Y por ejemplo, podríamos ver aquí el system, en este caso el X64 based processor, el cual evidentemente me está indicando que
+29:0229 minutes, 2 secondsdescargue esta primera opción. Así que le daría clic. En este caso se nos descarga el instalador, simplemente es ejecutarlo como administrador y seguir todos los pasos que nos indiquen. Y bueno, una vez habiendo completado cada
+29:1029 minutes, 10 secondsuno de estos pasos, tendremos funcionando Google Anti Gravity dentro de nuestro ordenador. Y listo, una vez hayamos instalado Google Anti Gravity dentro de nuestro ordenador, tenemos la
+29:1829 minutes, 18 secondssiguiente vista. Este, básicamente es un editor de código agéntico. De hecho, aquí vamos a tener tres secciones principales. Nos falta esta sección, la cual voy a clicar ahora mismo, que es el
+29:2529 minutes, 25 secondsExplorer, ¿vale? Le voy a dar clic en este punto y tenemos las tres secciones principales, ¿vale? En este caso tenemos, por ejemplo, esta primera sección, la cual es la siguiente, la del explorador. Y por ejemplo, en esa
+29:3329 minutes, 33 secondsprimera sección lo que vamos a ver nosotros es cada uno de los documentos de código, cada uno de los archivos de código que nuestro agente, que nuestra inteligencia artificial de Google
+29:4129 minutes, 41 secondsAntiravity va a ir generando por nosotros. Cada uno de estos documentos que se van a ir generando a lo largo de este de esta columna va a tener su respectivo código a lo largo de esta
+29:4829 minutes, 48 secondssegunda columna, la cual es la columna de Antigavity actualmente, ¿vale? La cual vendría a ser esta parte. Aquí vamos a ver exactamente el código que se vaya generando dentro de cada uno de
+29:5629 minutes, 56 secondsestos archivos, básicamente el detalle de cada una y precisamente el chat en donde vamos a comenzar a interactuar con este agente de Google Antiravit es precisamente la sección que aparece en
+30:0430 minutes, 4 secondsla columna número tres, ¿vale? Aquí vamos a comenzar a chatear, vamos a comenzar también a cambiar entre los modos de interacción, los modelos y demás. Esto lo vamos a ver en un rato, ¿vale? De hecho, si queremos aprender
+30:1230 minutes, 12 secondscómo usar Google Antiravity a un 95%, también les dejo un video por acá para que puedan aprender a construir su primera aplicación desde cero y también sin escribir una sola línea de código.
+30:2230 minutes, 22 secondsNo importa si antes hemos codeado o no, o no, ahora todo es posible. Ahora bien, retomando el tema con nano banan y es que hay un punto muy importante que tenemos que tener en cuenta. Google Anti
+30:2930 minutes, 29 secondsGravity al ser del stack de todo el espacio de trabajo de Google tiene integrado dentro de su mismo entorno de trabajo a Gemini Flash. Entonces es por
+30:3730 minutes, 37 secondsesa razón que también nosotros podemos generar imágenes usando nano Banalana 2 desde este mismo editor agéntico de Google Antiravity. Ahora bien, claramente esta generación es gratis,
+30:4630 minutes, 46 secondspero tiene sus límites, tiene sus distintos tokens diarios o un máximo número de generación de imágenes por día. Pero, ¿cómo podríamos hacerlo? En caso estemos interesados en hacerlo, por ejemplo, simplemente tendríamos que
+30:5430 minutes, 54 secondsdirigirnos a la sección de chat y en este caso escribir o dictarle lo que queremos construir. En este caso con una imagen, por ejemplo, vamos a indicar lo siguiente. Necesito crear una imagen, en
+31:0231 minutes, 2 secondseste caso de Machu Picchu, una imagen bastante profesional y casi panorámica de esta maravilla del mundo. Y pues, evidentemente, tenemos que cambiar antes
+31:1031 minutes, 10 secondsde enviar nuestra consulta el modo de interacción, en este caso a fast, porque vamos a ejecutar la tarea, no vamos a planificar nada y también el modelo, ¿vale? El modelo en este caso sería el
+31:1831 minutes, 18 secondsGemini Tri Flash. Entonces vamos a darle asent y nos vamos a dar cuenta que en este caso la generación de imágenes se va a realizar usando nano bananados 2,
+31:2631 minutes, 26 secondsque es precisamente lo que comienza a realizarse ahora mismo. ¿Por qué? Porque esta este modelo de Gemini Flash está integrado de manera nativa dentro de Google Antiravity. Es por esa razón que también podemos generar imágenes.
+31:3531 minutes, 35 secondsIncluso si vamos un poco más allá y generamos nuestras propias aplicaciones, también podríamos usar estas imágenes para embeberlas dentro de estas aplicaciones. Y en este caso es precisamente lo que se nos genera, ¿no?
+31:4431 minutes, 44 secondsTenemos la siguiente imagen. En este caso es básicamente la imagen de Macho Picchu y de hecho podríamos generar cualquier imagen, obviamente. Y listo.
+31:4931 minutes, 49 seconds¿Qué pasa si, por ejemplo quiero descargar esta imagen? Ahora, si nos damos cuenta, yo trato de darle aquí clic derecho y pues no se puede y tampoco hay algún link de descarga o algo. Tenemos que buscar aquí la sección
+31:5731 minutes, 57 secondsde artifacts porque es precisamente los documentos que se van generando a lo largo de todas las consultas y nuestras interacciones con Google Antiravity. Le damos a Artifacts y podemos buscar aquí
+32:0432 minutes, 4 secondsla imagen de Macho Picchu para que se abra de manera completa dentro de esta sección. ¿Cómo podemos descargarla?
+32:0932 minutes, 9 secondsHasta hace unos cuantos meses no se podía descargar esto, pero ya con las últimas actualizaciones de Nano Banana 2 podemos descargar cada una de las imágenes que vayamos generando con sus distintos modelos de generativa de
+32:1732 minutes, 17 secondsimágenes. Simplemente le damos clic al botón de export artifact y en este caso pues nos damos cuenta que es un PNG y podemos simplemente pues exportarlo a cualquier ubicación que nosotros deseamos, ¿vale? En este caso no voy a
+32:2632 minutes, 26 secondsexportarlo, pero sí llévense la idea de que también puedan generar imágenes desde Google Antiravity usando Nano Banana 2. Ahora bien, comenzamos a pensar de manera mucho más sistemática y
+32:3532 minutes, 35 secondstambién mucho más estratégica para poder nosotros mismos automatizar cualquier flujo de trabajo que nosotros actualmente realicemos, en este caso a través de un flujo agéntico, que es
+32:4332 minutes, 43 secondsexactamente lo que aprendremos a hacer en este video. En este caso para generar imágenes y también tener organizado cada uno de estos proyectos de generación de imágenes que vayamos realizando. Y
+32:5132 minutes, 51 secondscomenzamos con esto ahora mismo. Tenemos en primer lugar que crear un nuevo proyecto. En este caso le podemos dar a open folder, tanto en este botón el cual estoy colocando aquí en pantalla, o bien
+32:5932 minutes, 59 secondstambién podemos ir a la parte de file, abrir ese dropdown y colocar también open folder. Cualquiera de las dos opciones es más que válida. En este caso tendríamos que dirigirnos a la ubicación
+33:0733 minutes, 7 secondsde nuestros proyectos en Google Antigravity y crear alguna carpeta para nuestro proyecto. En este caso es precisamente lo que voy a hacer, así que voy a crear una carpeta acá. En este caso es precisamente eso lo que haremos.
+33:1633 minutes, 16 secondsAsí que crearé una carpeta en este punto le voy a new, creo una carpeta y este será nuestro nuevo proyecto. En este caso voy a colocar nano banana 2 YouTube. Listo, le doy a select folder y
+33:2433 minutes, 24 secondsprecisamente vamos a abrir este proyecto y toda la generación de código que vayamos precisamente desarrollando a lo largo de este proyecto lo tendremos en dicha ubicación en nuestro ordenador.
+33:3233 minutes, 32 secondsCada uno de los documentos los iremos visualizando a continuación a medida que se van generando. ¿Vale? Ahora, antes de comenzar a implementar este proyecto desde cero, quiero que tengan la idea
+Chapter 13: Demo del Flujo Agéntico
+33:4033 minutes, 40 secondscompleta en mente de lo que vamos a construir para este flujo agéntico.
+33:4333 minutes, 43 secondsEntonces, a continuación voy a hacer una pequeña demo de este flujo agéntico. No importa mucho los documentos que tengamos en la parte izquierda, porque en este caso, evidentemente, no es la idea, porque esto vamos a construirlo
+33:5133 minutes, 51 secondsdesde cero, ¿vale? Pero primero tenemos que tener la idea en mente. Perfecto. Y este es el flujo agéntico que vamos a construir. De hecho, si nos damos cuenta, tenemos en la parte de los documentos distintos distintas carpetas.
+34:0034 minutesTenemos en primer lugar la carpeta de agents, tenemos también la carpeta de imágenes, logs, prompts, scripts y después dos documentos más. En este caso el documento que nos permite definir
+34:0934 minutes, 9 secondsnuestras variables de entorno, es la que se conoce como el punto en ENV, y también el gemini.md, que básicamente son las instrucciones del sistema globales. En este caso, cada uno de
+34:1734 minutes, 17 secondsestos documentos nosotros vamos a saber exactamente cómo implementarlos dentro de nuestro proyecto y también mucho mejor, vamos a saber cómo personalizar este proyecto para nuestro caso
+34:2534 minutes, 25 secondsparticular. En este caso, este proyecto está orientado a crear imágenes para contenido de marketing. En este caso, por ejemplo, usando algún producto y generándonos este contenido de una
+34:3334 minutes, 33 secondspersona usándolo. O también contenido bastante profesional acerca de este mismo producto, simplemente mostrándolo en distintos escenarios, como por ejemplo alguno de los siguientes, que
+34:4134 minutes, 41 secondssería esta imagen. ¿Vale? Ahora bien, ¿por qué tenemos tantas carpetas dentro de este workflow agéntico? Y es que claramente tenemos en primer lugar la carpeta de punto agents, que de hecho si
+34:4834 minutes, 48 secondshemos seguido los videos anteriores sabremos que en esta carpeta tenemos alojadas todas las skills que tiene nuestro agente antigravity en este proyecto. Básicamente los superpoderes
+34:5634 minutes, 56 secondsde la gente que le hemos dado, ¿vale? En este caso, evidentemente, esta skill está relacionada a la generación de imágenes con nano banana 2 para la generación de prompts y también para la
+35:0435 minutes, 4 secondsejecución de un script, que lo veremos a continuación. Después tenemos la carpeta de imágenes. En esta carpeta, evidentemente, vamos alojando de manera estructurada cada una de las imágenes que nos va a generar Google Anti Gravity
+35:1235 minutes, 12 secondsa través de nanobanados. Por ejemplo, en este caso tenemos dos carpetas, la cual es la de mis product. ¿Por qué? Porque evidentemente son las carpetas que nos ha generado Antiravity a partir de las
+35:2135 minutes, 21 secondsinstrucciones que nosotros le hemos dado, tanto en el gemini.md, que vendría a ser este documento, y también a través del skill, ¿vale? Esto, ¿por qué? porque tenemos que mantener nuestro proyecto de
+35:2935 minutes, 29 secondsmanera superorganizada, bastante bien categorizada en función de las categorías de las imágenes que vaya generando. Eso para las imágenes.
+35:3535 minutes, 35 secondsDespués también tenemos los logs. Por ejemplo, en este caso decidí colocar un punto SV en donde vaya alojando el registro final de cada uno de los de las
+35:4235 minutes, 42 secondsgeneraciones de imágenes que yo vaya realizando a lo largo de este proyecto en el futuro o en el tiempo, ¿vale? De forma en que se tenga una trazabilidad completa de cada una de las generaciones, algo que también, por
+35:5135 minutes, 51 secondsejemplo, eso podríamos eh incorporar distintos análisis de costos o demás, ¿vale? Esto es bastante personalizable, como les comento. Leí es explicar un poco aquí qué es lo que se está buscando
+35:5835 minutes, 58 secondshacer y también, por ejemplo, los prompts que hemos usado para cada uno de estos de estas imágenes generadas. De hecho, en este caso, por ejemplo, tenemos el producto que habíamos visto hace un rato, el cual era el siguiente
+36:0636 minutes, 6 secondsde esta persona. ¿Cuál ha sido el prompt que es usado? En este caso es el prompt bastante avanzado, es un prompt que usa el concepto de Jason prompting. En pocas
+36:1336 minutes, 13 secondspalabras, ¿qué es Jason prompting? es hacer un prompt como el que nosotros hacemos en lenguaje natural, pero en este caso bien estructurado a partir de parámetros o argumentos, como lo están
+36:2236 minutes, 22 secondsdefiniendo acá en este Jason, que de hecho nosotros no hemos tenido que hacer este Jason prompt, lo ha hecho la por nosotros. Básicamente la idea en este workflow agéntico es muy simple. Yo le
+36:3036 minutes, 30 secondsdoy un prompt bastante básico, bastante vago a Google Anti Gravity. ¿Qué hace Google Anti Gravity? comienza a ejecutar las distintas lógicas que le hemos configurado a través del workflow
+36:3836 minutes, 38 secondsagéntico de manera supera automatizada para que este pueda extraer la consulta, convertirla en una consulta super avanzada usando técnicas avanzadas. En este caso el JSON prompting, que es
+36:4636 minutes, 46 secondsprecisamente lo que estamos viendo aquí, que de hecho es un prompt bastante extenso, solo que aquí no se ven las las líneas, ¿no? Es un prompt bastante extenso y con argumentos también bastante profesionales, ¿vale? Y a
+36:5436 minutes, 54 secondspartir de eso, pues evidentemente invocar a nanobanados para que haga la generación por su parte. Cabe resaltar que es una generación asíncrona, es decir, podemos generar múltiples imágenes a la misma vez y ahora veremos
+37:0337 minutes, 3 secondspor qué, pero claro, básicamente ese es el funcionamiento. Entonces, si nos damos cuenta, tenemos absolutamente todo un proyecto bien organizado. También tenemos claramente resultados
+37:1037 minutes, 10 secondssuperpesionales, imágenes que van de la mano con el nivel que quisiéramos nosotros alcanzar para cada una de nuestras creaciones. Y en este caso aquí está la clave y es que este workflow
+37:1837 minutes, 18 secondsagéntico podemos personalizarlo al 100% simplemente modificando o bien el gemine. MD o bien también el skill que le hemos dado a antiagravity. En este
+37:2637 minutes, 26 secondscaso, este proyecto podríamos usarlo para cualquier fin, ya sea, por ejemplo, para crear contenido promocional de nuestros servicios o productos, contenido que tenga que conservar
+37:3337 minutes, 33 secondsconsistencia de personajes, etcétera. Y todo esto de manera super organizada también con trazabilidad completa, ¿vale? Entonces, esa es la idea principal de lo que vamos a generar. Y
+37:4137 minutes, 41 secondspor ejemplo, ¿no? Para ponerlo a prueba, yo voy a comenzar acá a darle una instrucción. Por ejemplo, le vamos a decir lo siguiente. En este caso, pues recordemos que tenemos la imagen del producto y pues lo que queremos hacer
+37:4937 minutes, 49 secondsahora mismo es orientarlo hacia una campaña, por ejemplo, por el día de San Valentín. Y pues aquí la idea esforzar un poco a que la a trabaje. Así que vamos a enviarle un prompt super básico
+37:5737 minutes, 57 secondspara que lo convierta después usando su técnica de Jason prompt en un prompt super avanzado. Entonces comenzamos con ello. Le decimos lo siguiente. Necesito que el siguiente producto lo conviertas
+38:0538 minutes, 5 secondsa un material de marketing para promocionar por campaña de San Valentín.
+38:0838 minutes, 8 secondsY evidentemente lo que tenemos que hacer aquí es vincular esta imagen para que tenga la referencia del producto y después pueda adaptarlo a su prompt. Así que en este caso vamos a enviar lo siguiente. Vamos a vincular la imagen.
+38:1838 minutes, 18 seconds¿Cómo lo hacemos? Simplemente colocando un arroba. y tenemos que colocar el nombre del producto, por ejemplo, product, que sería el primero en este caso.
+38:2538 minutes, 25 secondsEntonces, ahí le damos a generar. Vamos a darle a generar y pues comienza todo el proceso del flujo agéntico. En este caso, en primer lugar, va analizando el skill.md, que básicamente es el skill
+38:3338 minutes, 33 secondsque le permite tener contexto completo de lo que va a tener que realizar a través del flujo agéntico. Y pues evidentemente, como podemos darnos cuentas, sigue un paso a paso super estructurado, super estandarizado, en
+38:4238 minutes, 42 secondsdonde, por ejemplo, ya creó aquí nuestro prompt, nuestro Jason Prompt avanzado para la campaña de Stan Valentín de este producto, ¿vale? Entonces tenemos que esperar unos cuantos segundos. En este
+38:5038 minutes, 50 secondscaso, lo que está haciendo es invocar a nano banana 2 para que genere la imagen.
+38:5438 minutes, 54 secondsEntonces es precisamente lo que vamos a esperar. Y después de haber esperado, vamos a ver que aquí ya no van a haber solo dos imágenes, sino que también aparecerá una tercera. En este caso, esa tercera imagen será la de nuestro
+39:0239 minutes, 2 secondsproducto para la campaña de San Valentín. Perfecto, ya lo tenemos. De hecho, es la siguiente imagen, la de Product Valentine's Marketing, la cual
+39:0939 minutes, 9 secondses sumamente idéntica a la de nuestro producto, pero en esta oportunidad orientada para un contenido de St Valentine. Entonces, básicamente esa es la idea. Si nos damos cuenta, no
+39:1839 minutes, 18 secondssolamente tenemos el prompt de esta imagen, también tenemos a la imagen.
+39:2139 minutes, 21 secondsPero, por ejemplo, ¿qué pasa si más adelante queremos editar la imagen? Pues simplemente sería cuestión de cambiar algunos parámetros mínimos del Jason prompt, ¿vale? De hecho, también tenemos
+39:2839 minutes, 28 secondslos logs, ¿por qué tenemos aquí el log.csv SV de cada una de las generaciones. De hecho, eso también podemos descargarlo. Ahora vamos a ver cómo. De hecho, si nos dirigimos a
+39:3639 minutes, 36 secondsnuestra carpeta de nuestro proyecto, en este caso tiene nombre image gen testing, pues podremos ver exactamente las mismas carpetas que estamos viendo aquí, ¿cierto? Tenemos el punto agents,
+39:4439 minutes, 44 secondstenemos el de scripts, tenemos también el de logs, tenemos el de promps y tenemos el de imágenes. Básicamente es básicamente lo mismo. Entonces, por ejemplo, podríamos ver el CSV que está
+39:5239 minutes, 52 secondsen logs y podríamos abrirlo en formato, en este caso, pun cv, pero con la aplicación de Excel. Entonces, podemos ver aquí exactamente cuándo es que se ha generado esta imagen. En este caso, el
+40:0040 minutes21 de abril, que es precisamente el día de hoy, se ha generado esta imagen. Y, por ejemplo, también tenemos acceso a los distintos recursos de esta misma imagen. Por ejemplo, tenemos acceso al
+40:0840 minutes, 8 secondsdocumento del prompt de esta imagen, también tenemos, por ejemplo, el output file, que es la imagen del mismo producto. Y también, por ejemplo, si queremos acceder al URL del mismo, por ejemplo, tenemos la siguiente, ¿no?
+40:1640 minutes, 16 secondsTenemos esta imagen. Simplemente sería cuestión de abrir nuestro navegador, en este caso, el siguiente, y lo buscamos.
+40:2140 minutes, 21 secondsDe hecho, aquí podemos ver también la imagen, ¿vale? Eso es superinesante porque nos permite tener el registro total, la trazabilidad de cada una de las generaciones. Como les comento, eso también incluso podríamos mejorarlo si
+40:2840 minutes, 28 secondses que queremos incluir los costos o cualquier otra data de valor. Y bueno, es precisamente eso lo que vamos a aprender a construir y personalizar el día de hoy. Entonces, volvemos a nuestro
+40:3640 minutes, 36 secondsproyecto anterior, el cual era el de nano banana 2 y para ello vamos a seguir el paso a paso de manera bastante simple. En primer lugar, tenemos que tener los documentos que les estoy compartiendo abajo. En primer lugar tenemos el documento de Skill MD.
+Chapter 14: Paso 1 — Descarga de Documentos Clave
+40:4640 minutes, 46 secondsDespués también tenemos el documento de gemini.md. Y también, por último, el script. En este caso, es es un archivo de código en formato Python usando el
+40:5440 minutes, 54 secondslenguaje de Python, el cual tiene de nombre generate- b file. Cada uno de estos documentos simplemente tenemos que hacer el dragraw para colocarlos dentro de nuestro proyecto en Google
+41:0241 minutes, 2 secondsAntigravit. Entonces, podríamos hacer básicamente lo siguiente. Lo jalamos, los colocamos dentro de nuestro proyecto y listo. Ahora bien, hay un punto muy importante a tener en cuenta aquí y es que si nos damos cuenta, el skill.md es
+41:1141 minutes, 11 secondsser una ubicación la cual no corresponde. ¿En qué ubicación tiene que estar nuestro skill.md siempre tiene que estar en la siguiente dirección. En este caso tenemos que crear un nuevo folder,
+41:1941 minutes, 19 secondsel cual va a tener nombre punagents, ¿vale? A este nuevo folder dentro del mismo vamos a crearle otro folder. En este caso, el nombre de nuestro folder
+41:2641 minutes, 26 secondsserá nano banana 2. Y dentro del mismo folder vamos a colocar ahora sí el skill.md. Entonces le vamos a mover en
+41:3341 minutes, 33 secondseste caso y tenemos exactamente esta skill.md m que la vamos a revisar a continuación dentro de nuestro folder de nano bananana 2 en punto agents, ¿vale?
+41:4141 minutes, 41 secondsTodos los demás documentos no los hemos ni siquiera movido más, solamente hemos reubicado para que pueda funcionar todo este workflow agéntico dentro de skill.md, ¿vale? Y bueno, ahora vamos a
+41:4941 minutes, 49 secondspasar a revisar cada uno de estos tres documentos de manera sers sencilla, a grandes rasgos, ¿vale? En este caso, entonces, comenzaremos con el documento más importante de los tres, el cual es
+Chapter 15: Documento 1 — gemini.md
+41:5741 minutes, 57 secondsel gemini.md. ¿Qué nos indica este documento? Que de hecho podemos ver aquí la vista de manera mucho más sencilla.
+42:0242 minutes, 2 seconds¿Qué nos indica este documento? En breves palabras, es la instrucción que le estamos dando a Antigravity dentro de este único proyecto para que sepa exactamente cómo comportarse y qué flujo
+42:1142 minutes, 11 secondsde trabajo tiene que seguir. Por ejemplo, que tenga contexto completo de cada una de las carpetas, lo cual se le está indicando en este punto. Le estamos indicando lo siguiente. Tenemos el
+42:1842 minutes, 18 secondssiguiente proyecto y este proyecto lo que tiene que tener son las distintas carpetas de imágenes, prompts, logs, scripts y demás, ¿vale? Esto es muy
+42:2642 minutes, 26 secondsimportante porque en base a esto, Google Antiravity decidirá, en caso no tenga estas carpetas, pues crearlas y en caso ya las tenga, pues trabajar sobre las mismas. tiene también todo este contexto
+42:3442 minutes, 34 secondsy también, por ejemplo, otras características principales, como por ejemplo el nombre automático de cada uno de los documentos que vaya generando a lo largo de todo el proyecto. También tiene contexto completo de cuál es el
+42:4242 minutes, 42 secondspaso a paso para hacer la generación de imágenes, en este caso usando el script, que también lo tenemos aquí, y también la skill de la cual dispone Google Antigravity en este proyecto.
+42:5042 minutes, 50 secondsBásicamente, ese es el propósito principal del gemini.md. Ahora vayamos a la parte crucial para la generación de imágenes, la cual es el skill.md. Este
+Chapter 16: Documento 2 — skill.md
+42:5842 minutes, 58 secondsskill.md tiene un objetivo principal, un único objetivo, el cual es el de generar Jason prompts super avanzados para que precisamente puedan calzar con el
+43:0643 minutes, 6 secondsobjetivo que yo le estoy dando este proyecto. En este caso, como les comenté antes, este proyecto trata acerca de generar imágenes para contenido promocional. Entonces, eso mismo está
+43:1443 minutes, 14 secondspuesto dentro de este skill.md. Y es por esa razón que lo que contiene este skill es precisamente toda la referencia de los parámetros que tiene que tener en cuenta para poder alcanzar un excelente nivel en la creación de un Jason prompt.
+43:2543 minutes, 25 secondspor ejemplo, distintos parámetros como el aspect ratio, también como la resolución, el output format, el número de imágenes, el safety tolerance y después también distintos esquemas de
+43:3343 minutes, 33 secondspromps, los cuales ya están puestos aquí y además de ejemplos, ¿vale? Básicamente es una guía rápida para Google Antiravity de forma tal que pueda generarme los mejores Jason Bromps para
+43:4143 minutes, 41 secondsel objetivo que estoy buscando, en este caso para mi proyecto de contenido promocional de marketing. Ahora bien, esto claramente eh viene a construirse en base a prueba y error, así que, por
+43:4943 minutes, 49 secondsejemplo, si quisiéramos personalizarlo, evidentemente también tendríamos que ajustar cada uno de estos ejemplos para que nuestros resultados sean mucho más consistentes y coherentes con lo que estamos buscando. Ahora bien, por
+43:5843 minutes, 58 secondsúltimo, tenemos también precisamente en esta sección tenemos el script, el generate file.python. Este básicamente es un script bastante avanzado, también
+Chapter 17: Documento 3 — generate_fal.py
+44:0644 minutes, 6 secondsdesarrollado con la ayuda de Google Antigravity para que precisamente pueda invocar a Nano Banana 2 a partir del prompt que nos haya generado el skill y también poder, evidentemente guardar
+44:1344 minutes, 13 secondscada uno de los documentos según lo que indique el gemini.m. Vale, básicamente ese es el funcionamiento de los tres en conjunto, cómo es que se engloban en un único workflow agéntico para poder no
+44:2244 minutes, 22 secondssolo estructurar de manera mucho más organizada nuestro proyecto o nuestros proyectos, sino que también para optimizar mucho más el tiempo de generación de imágenes y poder,
+44:2944 minutes, 29 secondsevidentemente escalar este proyecto de producción de imágenes, el cual evidentemente no solo trata de imágenes, de hecho también podríamos implementarlo
+44:3744 minutes, 37 secondspara desarrollar cualquier aplicación que requiera de imágenes y directamente embeberlas dentro de la misma. Entonces, ya hemos hecho el setup inicial
+44:4544 minutes, 45 secondscolocando cada uno de estos tres documentos en sus ubicaciones correspondientes, que es el primer paso.
+44:4944 minutes, 49 secondsAhora lo que nos falta es un segundo paso, ¿vale? Y son solo tres. El segundo de estos vendría a ser obtener una llave secreta para poder usar nano banana 2 a
+44:5744 minutes, 57 secondsun 55% más barato de lo que realmente se ofrece a través de Google. Y en este caso, evidentemente, vamos a usar para ello una plataforma de terceros. En este
+45:0545 minutes, 5 secondscaso, la plataforma que utilizo actualmente y que me va bastante bien es la de file. No obstante, cabe resaltar que tiene precios relativamente mayores
+45:1345 minutes, 13 secondsa los que ofrece Google Gemini en su plataforma. Así que más adelante vamos a ver cuál es la plataforma que tenemos que usar si queremos ahorrarnos un 55%, la cual es totalmente replicable si
+45:2145 minutes, 21 secondsvamos a usar exactamente el mismo flujo agéntico. En este caso tenemos que acceder a file.Ii, que es precisamente lo que estamos viendo aquí en pantalla y simplemente nos anos a crear una cuenta,
+45:2945 minutes, 29 seconds¿vale? En este caso, yo ya tengo una cuenta, así que me voy a loguear directamente. Y pues una vez ya estemos dentro de la cuenta, tenemos, evidentemente, la sección de dashboard y podemos buscar también todos los modelos
+45:3745 minutes, 37 secondsde generativa. Cabe resaltar que en esta plataforma no solamente tenemos modelos de generativa de imágenes, también de videos. Entonces, vamos a explorar algunos modelos. En este caso, le damos
+45:4545 minutes, 45 secondsaquí a explore models y pues vamos a pasar a buscar el modelo de nano banana 2, ¿vale? Aquí tenemos de hecho cada una de esas opciones. Tenemos que buscar el
+45:5245 minutes, 52 secondsque coloca como categoría texte. ¿Qué significa en este caso text image? que vamos a generar una imagen a partir de texto. ¿Qué otras alternativas tenemos?
+45:5945 minutes, 59 secondsTambién, por ejemplo, el image to image, el cual también soporta nano banana 2, que hace generar una imagen a partir de otra. En este caso, evidentemente, el nano banana 2 podemos ver también que tiene los distintos parámetros y demás.
+46:0946 minutes, 9 secondsPodemos ver, de hecho, aquí el costo por imagen que es de 0.08, como les comento, ligeramente mayor en comparación de lo que nos ofrece Google Studio, el cual estaba en 0.0672.
+46:1946 minutes, 19 secondsUna vez tengamos nuestra cuenta, pues evidentemente lo que tenemos que hacer en primer lugar es entrar a los créditos. Tenemos que recargar nuestra cuenta, en este caso, por ejemplo,
+Chapter 18: Paso 2 — Obtener API Key
+46:2646 minutes, 26 secondshaciendo eh una recarga, ya sea de 10 o $20, y después venir aquí a la sección de App case, que es precisamente lo que tenemos que extraer ahora mismo.
+46:3346 minutes, 33 secondsEntonces, vamos a darle aquí a un añadir llave. En este caso, el scope va a ser una API y vamos a crearla precisamente ahora mismo. De hecho, aquí nos genera una nueva llave, la cual nos indica y
+46:4246 minutes, 42 secondstenemos lo siguiente, ¿no? Vamos a copiar esta llave y vamos a llevarlo a nuestro proyecto de Google Antiravity.
+46:4646 minutes, 46 secondsAhora bien, ¿dónde tenemos que colocar esta variable? y también cómo tenemos que hacerlo. Eso se responde en un único documento y que es de hecho el documento
+46:5346 minutes, 53 secondsde punv, el cual nos va a permitir definir nuestra variables de entorno, en este caso nuestro file ap y después aquí colocar el valor del mismo. En este caso
+Chapter 19: Paso 3 — Configurar Variables de Entorno (.env)
+47:0247 minutes, 2 secondsen dos comillas, colocamos toda la llave que tenemos. Es así de simple, no tenemos que hacer ninguna configuración adicional. Ese es el segundo paso. El tercero es simplemente mandar la instrucción a nuestro proyecto, ¿vale?
+47:1147 minutes, 11 secondsEntonces, en tres simples pasos hemos seteado todo este sistema flujo agéntico y ahora sí podemos comenzar a generar las imágenes. Ahora bien, como les había
+47:1847 minutes, 18 secondsprometido antes, ¿cuál es la forma de usar nanobanados en este mismo flujo agéntico, pero a un 55% menos de costo?
+Chapter 20: Alternativa 55% Más Barata (kie.ai)
+47:2547 minutes, 25 secondsLa alternativa se conoce como Kie.
+47:2847 minutes, 28 secondsBásicamente el mismo funcionamiento de fil.ai. ¿Vale? En este caso, pues evidentemente lo que tendríamos que hacer es exactamente lo mismo. Nos registramos, nos creamos la nueva
+47:3647 minutes, 36 secondscuenta, usamos el modelo de nano banana 2 y para usar el modelo de nano banana 2, simplemente tendremos que cargar la cuenta con algo de salto y también después obtener nuestra llave secreta.
+47:4547 minutes, 45 secondsEvidentemente, cuando regresemos a usar en el punto NV esta llave secreta, pues podemos dejar el nombre como file apk también cambiarle el nombre como Kie
+47:5347 minutes, 53 secondsAPK. Y esto, evidentemente, pues también tendríamos que cambiarlo a lo largo de el gemite. Y el skill.md, md, que básicamente tienen como información la plataforma con la que estamos trabajando, en este caso con la de Fale.
+48:0348 minutes, 3 secondsEntonces, básicamente es este ligero cambio como para poder usarlo a un 55% más barato. Y listo. Bueno, ahora vamos a comenzar a generar nuestra primera imagen. Vamos a decirlo en este caso lo
+Chapter 21: Caso de Uso 01 (Texto-a-Imagen)
+48:1248 minutes, 12 secondssiguiente. Generame una imagen en la cual se muestre de manera panorámica el atardecer en una playa superhermoso, superromántico. Y bueno, le mandamos
+48:1948 minutes, 19 secondssimplemente esta instrucción. En este caso, pues tanto el modo de interacción como también el modelo que estamos usando, los dejamos por defecto, simplemente le damos send y
+48:2648 minutes, 26 secondsevidentemente vamos a ver el proceso que se va realizando a partir de este prom.
+48:2948 minutes, 29 secondsComo les comentaba, en primer lugar vamos a ver que se van a crear nuevas carpetas. ¿Por qué? Porque evidentemente el gemini.md exige que se use esa misma ruta para poder hacer el almacenamiento
+48:3848 minutes, 38 secondsde las imágenes, también el almacenamiento de los logs y también el registro en formato CSV de cada petición de creación de imagen. Entonces, se van
+48:4648 minutes, 46 secondsa crear cada una de estas nuevas carpetas y vamos a ver ahora mismo lo va a hacer. Precisamente a este punto ya podemos ver que se han completado cada una de las carpetas que habíamos
+48:5348 minutes, 53 secondssolicitado antes. De momento no tenemos ninguna imagen, ¿vale? Al igual que ningún log, al igual que ningún prompt, aunque sí podemos ver de hecho que aquí ya se generó el Jason prompt de este de esta solicitud de creación de imagen.
+49:0449 minutes, 4 secondsTambién tenemos, evidentemente, la carpeta de scripts, el punto ENV no se modifica porque claramente tiene nuestras credenciales y pues evidentemente el gemini.m MD tampoco porque es un documento de definición a
+49:1249 minutes, 12 secondsnivel global del proyecto. Entonces, simplemente le colocamos aquí a la para que continúe con cada una de de los pasos que tengan que seguir. Pues evidentemente dentro de esta carpeta de
+49:2049 minutes, 20 secondsimágenes vamos a ver el resultado final de la generación de la imagen que le habíamos solicitado en este caso.
+49:2449 minutes, 24 secondsPerfecto. Y se completó aquí la generación de la primera imagen. Aquí cabe resaltar una primera corrección que quiero hacer porque a lo largo de esta ejecución de antigravity me indicó que
+49:3249 minutes, 32 secondsla llave de file apk debe ir entre comillas. Entonces, esa es una corrección que tenemos que hacer para la parte anterior que les había comentado.
+49:3849 minutes, 38 secondsY pues, evidentemente, como les comenté, también cada una de las carpetas se ha ido generando a lo largo de la ejecución. Por ejemplo, las carpetas de imágenes, logs y prompts y evidentemente
+49:4649 minutes, 46 secondslos documentos dentro de las mismas también, como por ejemplo el Jason Prompt, el cual es evidentemente una versión mucho más mejorada y avanzada del prompt que nosotros le enviamos, que
+49:5449 minutes, 54 secondsera super básico o super vago. Y también, por ejemplo, el log de generación ya tiene apuntada mi primer registro y también, evidentemente, la imagen, ¿no?, de lo que le hemos
+50:0150 minutes, 1 secondsolicitado. En este caso era la vista de un atardecer en playa. Perfecto. Y básicamente es de esa forma en como vamos nosotros ir generando cada uno de los de las imágenes en función de los
+50:1050 minutes, 10 secondsdistintos proyectos de forma super estructurada, superorganizada y también bastante avanzada, asegurando la calidad de cada imagen y también cumplir con los objetivos de cada uno de nuestros
+50:1850 minutes, 18 secondsproyectos, porque como les comento, este workflow podemos personalizarlo de acuerdo a cualquier objetivo que nosotros estemos buscando alcanzar.
+50:2350 minutes, 23 secondsPerfecto, ya para finalizar esta parte me gustaría poner a prueba a Nano Banana 2 aplicando dos conceptos incluso mucho más interesantes para poder sacarle todo el máximo provecho a Nano Banana 2. En
+50:3250 minutes, 32 secondseste caso hemos comenzado haciendo esta generación de imágenes a partir de texto en donde nosotros le enviábamos nuestra consulta a Antigravity y Antigravity a
+50:3950 minutes, 39 secondstravés de este flujo agéntico lo que hacía era lo perfeccionaba este prompt en un formato de Jason Prompt. Pero claro, nosotros también podemos incluir imágenes dentro de nuestros prompt de
+50:4750 minutes, 47 secondsforma tal que no solamente se aplique esta técnica de text image, sino también de imagen a imagen o lo que se conoce como image to image, por ejemplo, lo
+50:5550 minutes, 55 secondscual puede venir bastante bien si queremos hacer distintas variaciones en función de una imagen de referencia. En este caso es precisamente lo que vamos a hacer a continuación. Vamos a comentarle lo siguiente. Necesito que para esta
+Chapter 22: Caso de Uso 02 (Imagen-a-Imagen)
+51:0451 minutes, 4 secondsimagen de la playa en un atardecer ya la conviertas tal vez pasadas unas 4 horas en donde ya sea de noche para ver tal vez eh la luna o las estrellas. Por
+51:1351 minutes, 13 secondsfavor, modifica entonces esta imagen, la cual te comparto a continuación. Y en este caso, evidentemente, podríamos compartirle esta imagen misma, la cual podemos copiar y pegar. O bien, también
+51:2051 minutes, 20 secondspodríamos referenciarla a través del arroba. Y puedes buscar, evidentemente, el nombre del mismo, el cual figura como missit y listo, ¿no? Tendríamos esta primera imagen, ¿vale? Entonces,
+51:2951 minutes, 29 secondssimplemente le damos y pues evidentemente podríamos ver también que esta generación de imagen viene también siendo a través de una imagen que se está realizando, no solamente de texto.
+51:3751 minutes, 37 secondsY de hecho también de así poder acompañar estas técnicas de forma tal que nuestra imagen resultante sea la que realmente estemos buscando. Ahora bien, cabe resaltar que nuevamente Google Anti
+51:4451 minutes, 44 secondsGravity va a seguir el paso a paso de nuestro workflow agéntico y, por ejemplo, ya acaba de generar el primer Jason prompt, en este caso para ya no el
+51:5251 minutes, 52 secondssunset, sino para la noche. En este caso este sería el prompt para la noche, ¿vale? Y de hecho, si nos damos cuenta, hay un punto super importante, el cuál es el input de imagen, en donde se le
+52:0052 minutesestá compartiendo a través del URL, que es precisamente lo que vamos a abrir ahora mismo, este URL, de manera tal que esta imagen se envía también como input
+52:0952 minutes, 9 secondspara referenciar mejor nuestro Jason prompt, ¿vale? Y este paso a paso, pues evidentemente continúa a lo largo de la ejecución de Google Antigravity y finalmente tendremos el resultado final,
+52:1752 minutes, 17 secondsel cual es el siguiente, sería esta imagen. Y si nos damos cuenta es un resultado bastante similar al anterior, ¿vale? En este caso están la luna, las
+52:2552 minutes, 25 secondsestrellas, el mar de noche. Y bueno, básicamente ese sería el resultado final. Y por último vamos a también hacer una última prueba en este caso ya
+Chapter 23: Caso de Uso 03 (Generación de Imágenes en Lotes)
+52:3252 minutes, 32 secondsno destacando tan solo el la generación de texto a imagen o de imagen a imagen, sino también haciendo pruebas de generación de imágenes de manera
+52:4052 minutes, 40 secondsasíncrona. Es decir, que se genere una imagen por un lado, que se genere otra al mismo tiempo por otro lado y después una tercera tal vez al mismo lado y que, por ejemplo, sea el mismo concepto de imagen, pero con distintos estilos.
+52:5052 minutes, 50 secondsVamos a probar también esta última prueba, la cual es mucho más avanzada, evidentemente. Okay, perfecto. Para esta última prueba, entonces, he conseguido la siguiente imagen. En este caso es la de un polo, ¿vale? De una marca. Y lo
+52:5852 minutes, 58 secondsque vamos a hacer a continuación es poner a prueba este polo en una persona.
+53:0153 minutes, 1 secondTú puedes variando el estilo de cada una de las fotografías. Por ejemplo, si lo queremos para un estilo de lifestyle o bien para vintage o también para una
+53:0853 minutes, 8 secondsfoto de editorial. Aquí, pues, evidentemente, además de la foto de este polo, también tengo la foto de la persona y quiero que lo vista en cada uno de esos estilos. Entonces, en base a
+53:1653 minutes, 16 secondsesto, vamos a pasarle estos dos inputs a nuestro agente de Wel antigravity y también le pasaremos el prompt para que nos genere estas imágenes en cada uno de estos estilos diferentes. Genera
+53:2453 minutes, 24 secondsdistintos estilos de fotografías para la persona que te pasó a continuación en la imagen uno adjunta que esté vistiendo el polo, que es la imagen dos adjunta, en diferentes estilos. Como te comento, los
+53:3253 minutes, 32 secondsestilos que vamos a usar en este caso para cada una de estas tres imágenes son, en primer lugar, lifestyle, después vintage o retro y por último de estudio,
+53:4153 minutes, 41 seconds¿vale? Générame entonces estas tres imágenes de manera síncrona. Pues evidentemente después del prompt tenemos que adjuntar estas imágenes. Perfecto. Y antes de enviar el prompt en este punto
+53:5053 minutes, 50 secondspara que se pueda guardar consistencia tanto entre la persona que es el sujeto como también fidelidad con los objetos, tenemos que asegurarnos de pasarles en
+53:5753 minutes, 57 secondseste caso alguna URL de cada una de estas imágenes. Y en este caso, para ello, pues he alojado cada una de estas imágenes en IMAure, que es precisamente la plataforma que nos permite alojar de
+54:0554 minutes, 5 secondsmanera totalmente gratis cada una de las imágenes y obtener su URL para poder vincularlos a ese tipo de casos.
+54:1054 minutes, 10 secondsEntonces, simplemente completamos el promptima parte, la cual corresponde a la imagen de referencia de la persona, colocamos el URL y también la del polo, que colocamos también su URL. Listo,
+54:1854 minutes, 18 secondsahora sí podemos enviar entonces nuestra solicitud, nuestro prompt. Le damos a enviar y esperamos. Y pues evidentemente tenemos aquí los resultados finales, en
+54:2654 minutes, 26 secondseste caso cada uno de los Jason prompts que ha generado Google Antiravity de manera avanzada a través de su skill de generación de Jason Prompts. Tenemos aquí cada uno de estos prompts. De
+54:3454 minutes, 34 secondshecho, si podemos ver aquí tenemos un nuevo argumento, el cual es el de input de imagen. ¿Por qué? para poder referenciar de manera bastante consistente la imagen de la persona que
+54:4354 minutes, 43 secondsqueremos utilizar, en este caso la imagen de esta persona, ¿vale? Bien, entonces eso mismo se ve replicado precisamente en cada una de las de los
+54:5054 minutes, 50 secondsJason prompts y también finalmente tenemos aquí el resultado final de las imágenes. Por ejemplo, para la persona en estilo lifestyle con el polo de Focusman. También, por ejemplo, tenemos
+54:5954 minutes, 59 secondsaquí el estilo studio en el cual se ve exactamente la misma persona porque precisamente hemos usado la imagen de referencia con el mismo polo, ¿vale? y también el estilo vintage en donde se
+55:0755 minutes, 7 secondsve, digamos, un estilo un tanto más retro de la misma persona con el mismo objeto, el mismo polvo. ¿Vale? Entonces ya con esto hemos terminado completamente este primer proyecto con
+55:1655 minutes, 16 secondsel objetivo de hacer mucho más efectivo este proceso de generación de imágenes, ¿vale? Y como les comentaba antes, esto no solamente tenemos que destinarlo a una implicancia netamente de negocio,
+55:2555 minutes, 25 secondspor ejemplo, para la creación de contenido de marketing o tal vez promoción de productos, ¿no?, sino que también podemos usarlo, por ejemplo, para partes más técnicas. Si por ejemplo queremos desarrollar una página web de
+55:3355 minutes, 33 secondsmanera 100% completa con imágenes ya embebidas o insertadas dentro de la misma, pues también podemos desencadenar todo este flujo. Pero antes había un punto muy importante que quería también
+55:4255 minutes, 42 secondscomentarles y es que esta skill.md MD no necesariamente tiene que ser una skill en su versión final o estática, sino que también esta skill puede ir mejorándose
+Chapter 24: Power Tip: Mejora Continua de skill.md
+55:5055 minutes, 50 secondsa lo largo del tiempo, a lo largo de las iteraciones que tú mismo vayas performando con Google Antiravity a lo largo de este flujo agéntico. ¿Y cómo así podemos actualizarlo? Pues
+55:5755 minutes, 57 secondsevidentemente digamos que, por ejemplo, hay algún estilo que no me está gustando, por ejemplo, tal vez algún patrón que estoy viendo que no me está gustando en la generación de la de la
+56:0556 minutes, 5 secondsimagen. ¿Por qué? Porque en la skill tenemos el Jason Bromps que evidentemente nos genera pues las imágenes, ¿no? Entonces por ejemplo digamos que esté aquí el aspect ratio en
+56:1356 minutes, 13 seconds45 y la resolución sea de 2K. ¿Qué pasa si por ejemplo queremos cambiar el aspect ratio y también la resolución?
+56:1856 minutes, 18 secondsPues evidentemente como les comento, este skill.md puede actualizarse y decirse que para todas las imágenes se va a usar, por ejemplo, un aspect ratio del 916 con una resolución, por ejemplo, de 4K. Digamos que sea de esa forma.
+56:2856 minutes, 28 secondsEntonces, yo podría pedirle antiravity que actualice el skill y evidentemente la skill se va a actualizar y estos cambios se verían reflejados en los resultados de las imágenes que generes con nano banana 2. Perfecto, y ya con
+56:3656 minutes, 36 secondsesto damos por concluido el video, no sin antes mencionar ahora sí algunas últimas conclusiones clave a lo largo de todo lo que hemos estado revisando, estos nuevos conceptos, por ahí
+56:4456 minutes, 44 secondstecnologías, por ahí nuevas técnicas, por ejemplo, en temas de prompts y también conclusiones que deberíamos rescatar de este video en general. Son cinco, comenzando por la primera y tal
+Chapter 25: 5 Conclusiones Clave del Video
+56:5256 minutes, 52 secondsvez una de las más importantes, y es que Nano Banana 2, como hemos podido ya visualizar, no es solamente un modelo mucho más rápido en cuanto a generación de imágenes, sino que también con
+57:0157 minutes, 1 secondgrandes capacidades, como por ejemplo la de razonamiento y también la de búsqueda en la web en tiempo real. Entonces, es un modelo que no nos da a elegir,
+57:0857 minutes, 8 secondsbásicamente porque combina la excelencia en la calidad de Nano Banana Pro junto con la velocidad de Gemini Flash. Además de que tenemos que tener en
+57:1657 minutes, 16 secondsconsideración también de que el costo por generación de imagen es significativamente menor al costo que tenemos que asumir al momento de generar una imagen en nano bananana pro. Dos,
+57:2457 minutes, 24 secondspodemos mejorar drásticamente los resultados de las imágenes que creemos con nano bananana. dos con cualquier modelo de inteligencia artificial generativa de imágenes usando la técnica
+57:3257 minutes, 32 secondsavanzada de Jason Prompting. Y evidentemente eso también nos da mucho más control al momento de, por ejemplo, tener que editar imágenes o bien crearlas desde cero. Tres, y tiene que
+57:4057 minutes, 40 secondsver con el concepto de flujos agénticos, que de hecho es lo que hemos revisado y estudiado a lo largo de todo este video, es un flujo agéntico, lo cual es un concepto que evidentemente a día de hoy
+57:4957 minutes, 49 secondsestá reemplazando por completo a las automatizaciones rígidas. Por ejemplo, automatizaciones que antes diseñábamos con N8N o bien con Make o Sapier, hoy en
+57:5757 minutes, 57 secondsdía son flujos agénticos en donde la IA interviene y precisamente nosotros si nos damos cuenta no tenemos que realizar nada más que simplemente una simple consulta. Es como una alternativa de
+58:0558 minutes, 5 secondsautomatización 2.0 en donde la inteligencia artificial es quien potencia el desarrollo de todo este flujo paso a paso. Cuatro, y tiene que ver con un último punto que acabamos de
+58:1358 minutes, 13 secondsver ahorita y es que un skill no debería ser estático, de hecho debería aprender con nosotros y es un superper que debería actualizarse para nuestro agente de Google Antigravity. Y cinco, que es
+58:2158 minutes, 21 secondsla idea que te quiero que te lleves de este video, que lo que has aprendido hoy no es solamente una herramienta, sino que un sistema. Un sistema que tú puedes replicar directamente en cualquier tarea que tú tengas en tu día a día a través
+58:3058 minutes, 30 secondsdel concepto de fijos agénticos y poder automatizar distintas tareas tan simples como, por ejemplo, en este caso la generación de imágenes y poder pensar también no solo de manera sistemática,
+58:3858 minutes, 38 secondstambién de manera holística y poder reducir cada uno de estos tiempos drásticamente aplicando el concepto de flujos agénticos. has aprendido a usar nano banana 2, también aplicar técnicas
+58:4758 minutes, 47 secondsavanzadas de Jason prompting y pues todo esto trabajando en el entorno de Google Antiravity. De hecho, estoy dejándote abajo mismo el sistema completo para que
+58:5458 minutes, 54 secondstú mismo puedas implementarlo directamente en tu ordenador. Asimismo, personalizarlo si consideras necesario o también escalarlo. Gracias por acompañarme a lo largo de todo este video y espero que también hayas
+59:0359 minutes, 3 secondsaprendido muchísimo a través de este video y también de las ideas que te llevas del mismo. Si te ha gustado el contenido y también consideras que te ha sido de mucho valor, no dudes en dejar
+59:1059 minutes, 10 secondstu like y también suscribirte, que se viene contenido mucho mejor que este y también de manera mucho más frecuente, que de hecho el próximo video que tenemos preparando es simplemente algo
+59:1959 minutes, 19 secondssuper increíble, que es también cómo integrar Google Antidabit de forma tal que trabajen de manera colaborativa con Notebook LM, que ya aprenderemos qué es,
+59:2659 minutes, 26 secondsy también cómo sacarle el máximo provecho. Aquí abajo te dejo dos videos, los cuales puedes revisar en caso quieras profundizar más a fondo en aprender y masterizar esta herramienta
+59:3459 minutes, 34 secondsde Google Antigravity para que aprendas a construir una aplicación tuya completamente desde cero y sin tocar una sola línea de código y también para que aprendas cómo darle superpereres, un
+59:4259 minutes, 42 secondsconcepto que de hecho hemos usado en este video a tu agente de antigravity.
+59:4459 minutes, 44 secondsTe dejo estos dos videos para que los revises si es que lo necesitas. Conmigo ha sido todo por hoy y recuerda, aprende y domina la inteligencia artificial mientras sea una ventaja y no un requisito. No.
+
+--
+
+Descripcion de video en YouTube:
+
+⏱️ Índice de Contenido (Timestamps)
+
+00:00:00 - Introducción: Nano Banana 2 + Antigravity
+00:01:55 - Evolución de Nano Banana
+00:04:03 - Las 3 Ventajas Clave de Nano Banana 2
+00:05:53 - Características Principales de Nano Banana 2
+00:07:46 - Característica #1 — Conocimiento en Tiempo Real
+00:13:38 - Característica #2 — Renderizado de Texto y Traducciones
+00:17:14 - Característica #3 — Consistencia de Personajes y Objetos
+00:18:38 - Característica #4 — Adherencia Precisa a Instrucciones
+00:19:47 - Característica #5 — Ratios, Resoluciones y Ángulos
+00:22:22 - Característica #6 — Hiperrealismo y Fidelidad Visual
+00:23:35 - Cómo Usar Nano Banana 2 Gratis (Gemini + AI Studio)
+00:28:30 - Descargar & Instalar Google Antigravity
+00:33:35 - Demo del Flujo Agéntico
+00:40:40 - Paso 1 — Descarga de Documentos Clave
+00:41:54 - Documento 1 — gemini.md
+00:42:56 - Documento 2 — skill.md
+00:44:02 - Documento 3 — generate_fal.py
+00:46:20 - Paso 2 — Obtener API Key
+00:47:01 - Paso 3 — Configurar Variables de Entorno (.env)
+00:47:20 - Alternativa 55% Más Barata (kie.ai)
+00:48:07 - Caso de Uso 01 (Texto-a-Imagen)
+00:51:04 - Caso de Uso 02 (Imagen-a-Imagen)
+00:52:32 - Caso de Uso 03 (Generación de Imágenes en Lotes)
+00:55:50 - Power Tip: Mejora Continua de skill.md
+00:56:50 - 5 Conclusiones Clave del Video
+00:59:57 - Próximo Lanzamiento: Antigravity + NotebookLM
